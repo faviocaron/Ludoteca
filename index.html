@@ -1,6 +1,6 @@
 <!DOCTYPE html><html class="" lang="es"><head>
 <meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
 <title>El Cine de Coco — Programa de Funciones · Temporada 2026</title>
 <meta content="El Cine de Coco: una colección de juegos de mesa presentada como cartelera de cine, con siete salas, boletería con filtros y el sello rojo de los favoritos." name="description">
 <meta content="#0B0807" name="theme-color">
@@ -868,6 +868,12 @@ html.rev-on .rev{transition-duration:.5s;transition-timing-function:var(--cine-e
 .cr-texto{min-width:0;flex:1}.coco-ruleta h4{font-size:clamp(1.1rem,3vw,1.55rem);line-height:1.15;overflow-wrap:anywhere}
 .coco-ruleta .rt-datos{margin:10px 0 0;line-height:1.6}
 @media(max-width:500px){.coco-ruleta{gap:14px}.coco-ruleta .rt-mini{width:92px;height:108px;flex-basis:92px}}
+
+/* iPhone: la barra superior cubre la franja del reloj y el notch.
+   En otros dispositivos env() vale 0 y no cambia nada. */
+nav{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+html{scroll-padding-top:env(safe-area-inset-top)}
 </style>
 </head>
 <body class="">
