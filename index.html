@@ -537,6 +537,9 @@ html.js .avisojs{display:none}
 }
 .fbuscar input::placeholder{color:var(--humo2-texto)}
 .fbuscar input:focus{outline:none;border-color:var(--orovivo);box-shadow:0 0 0 3px rgba(235,200,120,.14)}
+.fcheck{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:0 0 26px;font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--orovivo);cursor:pointer;width:fit-content}
+.fcheck input{width:20px;height:20px;margin:0;accent-color:var(--oro);cursor:pointer;flex:none}
+.fcheck-ayuda{font-family:var(--grotesk);font-size:.85rem;letter-spacing:0;text-transform:none;color:var(--humo)}
 .filtros{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:30px;align-items:end}
 .flabel{font-family:var(--mono);font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--oro);margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -1340,7 +1343,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="codigo">C·03 · Inmersión silenciosa</div>
 <h3>La Tripulación: Mar Profundo</h3>
 <div class="logline">Sabemos qué hay que lograr. No podemos decirlo todo.</div>
-<p class="pitch">Una expedición submarina desciende hacia lo más profundo del océano, donde ningún sonar llegó antes. Misión tras misión, la tripulación avanza en la oscuridad del abismo, y cada maniobra exige una coordinación perfecta. El problema es que casi no pueden hablar entre ustedes. Solo les queda confiar.</p>
+<p class="pitch">En algún lugar del fondo del océano descansa Mu, el continente perdido que nadie pudo encontrar. Una expedición submarina baja a buscarlo, más hondo de lo que llegó cualquier sonar. Misión tras misión, la tripulación avanza en la oscuridad del abismo y cada maniobra exige una coordinación perfecta. El problema es que casi no pueden hablar entre ustedes. Solo les queda confiar.</p>
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–5 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
@@ -2359,7 +2362,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="codigo">L·06 · Vértigo de objetos</div>
 <h3>Ghost Blitz</h3>
 <div class="logline">Reconocer lo que falta puede ser más difícil que verlo.</div>
-<p class="pitch">Baltasar, el fantasma del castillo, encontró una vieja cámara de fotos y se divierte haciendo desaparecer cosas. El problema es que la cámara no siempre saca bien los colores. Cuando aparece una foto, hay que manotear rápido el objeto correcto: el que salió tal cual, o el único que no figura por ningún lado.</p>
+<p class="pitch">Balduin, el fantasma del castillo, encontró una vieja cámara de fotos y se divierte haciendo desaparecer cosas. El problema es que la cámara no siempre saca bien los colores. Cuando aparece una foto, hay que manotear rápido el objeto correcto: el que salió tal cual, o el único que no figura por ningún lado.</p>
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
@@ -2822,6 +2825,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fbuscar">
 <label class="flabel" for="q">¿Buscás un juego en particular? <span class="opcional">Opcional</span></label><input aria-describedby="ayuda-busqueda" autocomplete="off" id="q" placeholder="Escribí un nombre, por ejemplo: Paleo" type="search"><p class="fayuda" id="ayuda-busqueda">Dejalo vacío para ver todos los juegos que coincidan con tus filtros.</p>
 </div>
+<label class="fcheck" for="f-premio"><input id="f-premio" type="checkbox"> Solo premiados <span class="fcheck-ayuda">Juegos con al menos un premio en su ficha</span></label>
 <div class="filtros">
 <div class="fgrupo"><label class="flabel" for="f-jug">¿Cuántas personas van a jugar?</label><select id="f-jug" class="fselect" aria-describedby="ayuda-jugadores"><option value="">Cualquier cantidad</option><option value="1">1 persona · solitario</option><option value="2">2 personas</option><option value="2x">2 personas · solo juegos para dos</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option><option value="more">13 o más personas…</option></select><p class="fayuda" id="ayuda-jugadores">Contá personas, no equipos. Incluite a vos.</p><div id="jugadores-extra" hidden><label for="jugadores-exactos">¿Cuántas exactamente?</label><input id="jugadores-exactos" type="number" min="13" step="1" required value="13" inputmode="numeric" aria-describedby="ayuda-exactos"><p class="fayuda" id="ayuda-exactos">Escribí el total de personas, por ejemplo: 16.</p></div></div>
 <div class="fgrupo"><label class="flabel" for="f-tiempo">¿Cuánto tiempo tienen por juego?</label><select id="f-tiempo" class="fselect" aria-describedby="ayuda-tiempo"><option value="">Sin límite de tiempo</option><option value="20">Hasta 20 minutos</option><option value="45">Hasta 45 minutos</option><option value="60">Hasta 60 minutos</option><option value="90">Hasta 90 minutos</option><option value="120">Hasta 120 minutos</option><option value="180">Hasta 180 minutos</option></select><p class="fayuda" id="ayuda-tiempo">Elegí el máximo disponible. Las duraciones son aproximadas.</p></div>
@@ -3324,7 +3328,7 @@ const JUEGOS=[
     "min": "30′",
     "int": 2,
     "modo": "Cooperativo",
-    "p": "Una expedición submarina desciende hacia lo más profundo del océano, donde ningún sonar llegó antes. Misión tras misión, la tripulación avanza en la oscuridad del abismo, y cada maniobra exige una coordinación perfecta. El problema es que casi no pueden hablar entre ustedes. Solo les queda confiar.",
+    "p": "En algún lugar del fondo del océano descansa Mu, el continente perdido que nadie pudo encontrar. Una expedición submarina baja a buscarlo, más hondo de lo que llegó cualquier sonar. Misión tras misión, la tripulación avanza en la oscuridad del abismo y cada maniobra exige una coordinación perfecta. El problema es que casi no pueden hablar entre ustedes. Solo les queda confiar.",
     "tiempo": {
       "desde": 30,
       "hasta": 30,
@@ -4559,7 +4563,7 @@ const JUEGOS=[
     "min": "15′",
     "int": 1,
     "modo": "Competitivo",
-    "p": "Baltasar, el fantasma del castillo, encontró una vieja cámara de fotos y se divierte haciendo desaparecer cosas. El problema es que la cámara no siempre saca bien los colores. Cuando aparece una foto, hay que manotear rápido el objeto correcto: el que salió tal cual, o el único que no figura por ningún lado.",
+    "p": "Balduin, el fantasma del castillo, encontró una vieja cámara de fotos y se divierte haciendo desaparecer cosas. El problema es que la cámara no siempre saca bien los colores. Cuando aparece una foto, hay que manotear rápido el objeto correcto: el que salió tal cual, o el único que no figura por ningún lado.",
     "tiempo": {
       "desde": 15,
       "hasta": 15,
@@ -6853,7 +6857,7 @@ seguro("orden-columnas",function(){
 });
 
 /* ============ FILTROS ============ */
-const F={p:null,t:null,m:new Set(),q:null,duo:false};
+const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false};
 const soloDos=g=>{const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
 const PT=[20,45,60,90,120,180].map(n=>["hasta "+n+" minutos por juego",String(n)]);
 const MODOS=["Cooperativo", "Competitivo", "En equipos", "Roles ocultos", "Solitario"];
@@ -6870,7 +6874,7 @@ function pasaTiempo(g){return !F.t||F.t==="999"||g.tiempo.libre||(g.tiempo.hasta
 function candidatos(){
  if(F.p>=13&&!$("#jugadores-exactos").checkValidity())return [];
  const q=norm(F.q||"");
- return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>norm(s).includes(q))));
+ return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>norm(s).includes(q))));
 }
 function parejasCompatibles(vis){
  const result=[];
@@ -6886,7 +6890,7 @@ function aplicar(){
  const vis=candidatos(),codes=new Set(vis.map(g=>g.c));
  document.querySelectorAll("#programa .fila[data-i]").forEach(row=>{const g=JUEGOS[+row.dataset.i];row.classList.toggle("oculta",!g||!codes.has(g.c));});
  const count=$("#cuenta"),vacio=$("#vacio");if(count)count.textContent=vis.length;if(vacio)vacio.hidden=vis.length>0;
- const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.q)parts.push(`búsqueda: «${F.q}»`);
+ const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
  const ticket=$("#tk-texto");if(ticket){ticket.replaceChildren(document.createTextNode(parts.length?"ENTRADA — ":"ENTRADA GENERAL — "));const b=document.createElement("b");b.textContent=parts.length?parts.join(" · "):"SIN FILTROS";ticket.appendChild(b);}
  const rf=$("#resultado-filtros");if(rf)rf.textContent=`Mostrando ${vis.length} ${vis.length===1?"función disponible":"funciones disponibles"}${parts.length?" para "+parts.join(" · "):""}.${F.t&&F.t!=="999"?" Se toma la duración máxima indicada; los juegos de tiempo libre se pueden adaptar.":""}`;
  const single=$("#qjugar"),double=$("#qdoble");if(single)single.disabled=!vis.length;
@@ -6895,6 +6899,7 @@ function aplicar(){
  $("#f-jug").value=F.duo?"2x":F.p>=13?"more":F.p?String(F.p):"";
  $("#f-tiempo").value=F.t||"";
  $("#f-modo").value=[...F.m][0]||"";
+ const fp=$("#f-premio");if(fp)fp.checked=F.premio;
  $("#ayuda-modo").textContent=AYUDA_MODOS[$("#f-modo").value]||"Todas: mostrá cualquier forma de jugar.";
  const exacto=$("#jugadores-extra");if(exacto)exacto.hidden=!(F.p>=13);
  $("#jugadores-exactos").setAttribute("aria-invalid",String(F.p>=13&&!$("#jugadores-exactos").checkValidity()));
@@ -6903,7 +6908,7 @@ function aplicar(){
  restripe();cineList(cineBefore);
 }
 function cambiarFiltros(){clearTimeout(consultaTimer);consultaTimer=null;cancelarRecomendacion();aplicar();}
-function resetTodo(){F.p=F.t=F.q=null;F.duo=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
+function resetTodo(){F.p=F.t=F.q=null;F.duo=false;F.premio=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
 $("#resetf")?.addEventListener("click",resetTodo);
 document.addEventListener("click",e=>{if(e.target.closest("#resetf2"))resetTodo();});
 $("#f-jug").addEventListener("change",e=>{
@@ -6912,6 +6917,7 @@ $("#f-jug").addEventListener("change",e=>{
  F.duo=v==="2x";
  cambiarFiltros();if(v==="more")$("#jugadores-exactos").focus();
 });
+$("#f-premio")?.addEventListener("change",e=>{F.premio=e.target.checked;cambiarFiltros();});
 $("#f-tiempo").addEventListener("change",e=>{F.t=e.target.value||null;cambiarFiltros();});
 $("#f-modo").addEventListener("change",e=>{F.m.clear();if(e.target.value)F.m.add(e.target.value);cambiarFiltros();});
 $("#jugadores-exactos")?.addEventListener("input",e=>{const value=e.target.valueAsNumber;if(Number.isSafeInteger(value)&&value>=13)F.p=value;cambiarFiltros();});
