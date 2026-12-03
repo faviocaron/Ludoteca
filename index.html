@@ -2866,7 +2866,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <label class="flabel" for="q">¿Buscás un juego en particular? <span class="opcional">Opcional</span></label><input aria-describedby="ayuda-busqueda" autocomplete="off" id="q" placeholder="Escribí un nombre, por ejemplo: Paleo" type="search"><p class="fayuda" id="ayuda-busqueda">Dejalo vacío para ver todos los juegos que coincidan con tus filtros.</p>
 </div>
 <div class="filtros">
-<div class="fgrupo"><label class="flabel" for="f-jug">¿Cuántas personas van a jugar?</label><select id="f-jug" class="fselect" aria-describedby="ayuda-jugadores"><option value="">Cualquier cantidad</option><option value="1">1 persona · solitario</option><option value="2">2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option><option value="more">13 o más personas…</option></select><p class="fayuda" id="ayuda-jugadores">Contá personas, no equipos. Incluite a vos.</p><div id="jugadores-extra" hidden><label for="jugadores-exactos">¿Cuántas exactamente?</label><input id="jugadores-exactos" type="number" min="13" step="1" required value="13" inputmode="numeric" aria-describedby="ayuda-exactos"><p class="fayuda" id="ayuda-exactos">Escribí el total de personas, por ejemplo: 16.</p></div></div>
+<div class="fgrupo"><label class="flabel" for="f-jug">¿Cuántas personas van a jugar?</label><select id="f-jug" class="fselect" aria-describedby="ayuda-jugadores"><option value="">Cualquier cantidad</option><option value="1">1 persona · solitario</option><option value="2">2 personas</option><option value="2x">2 personas · solo juegos para dos</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option><option value="more">13 o más personas…</option></select><p class="fayuda" id="ayuda-jugadores">Contá personas, no equipos. Incluite a vos.</p><div id="jugadores-extra" hidden><label for="jugadores-exactos">¿Cuántas exactamente?</label><input id="jugadores-exactos" type="number" min="13" step="1" required value="13" inputmode="numeric" aria-describedby="ayuda-exactos"><p class="fayuda" id="ayuda-exactos">Escribí el total de personas, por ejemplo: 16.</p></div></div>
 <div class="fgrupo"><label class="flabel" for="f-tiempo">¿Cuánto tiempo tienen por juego?</label><select id="f-tiempo" class="fselect" aria-describedby="ayuda-tiempo"><option value="">Sin límite de tiempo</option><option value="20">Hasta 20 minutos</option><option value="45">Hasta 45 minutos</option><option value="60">Hasta 60 minutos</option><option value="90">Hasta 90 minutos</option><option value="120">Hasta 120 minutos</option><option value="180">Hasta 180 minutos</option></select><p class="fayuda" id="ayuda-tiempo">Elegí el máximo disponible. Las duraciones son aproximadas.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-modo">¿Qué experiencia buscan?</label><select id="f-modo" class="fselect" aria-describedby="ayuda-modo"><option value="">Todas</option><option value="Cooperativo">Cooperativo</option><option value="Competitivo">Competitivo</option><option value="En equipos">En equipos</option><option value="Roles ocultos">Roles ocultos</option><option value="Solitario">Solitario</option></select><p class="fayuda" id="ayuda-modo" aria-live="polite">Todas: mostrá cualquier forma de jugar.</p></div>
 <div class="fgrupo fgrupo-accion"><div><button class="qjugar" id="qjugar" title="Elegir un juego entre los resultados" type="button" aria-describedby="ayuda-uno">🎟️ Que Coco elija un juego</button><p class="fayuda" id="ayuda-uno">Una recomendación entre los juegos de la lista.</p></div><div><button class="qdoble" id="qdoble" title="Elegir dos juegos para la misma mesa" type="button" aria-describedby="ayuda-doble">🎬 Programa doble · 2 juegos</button><p class="fayuda" id="ayuda-doble">Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.</p></div></div>
@@ -6311,7 +6311,8 @@ seguro("orden-columnas",function(){
 });
 
 /* ============ FILTROS ============ */
-const F={p:null,t:null,m:new Set(),q:null};
+const F={p:null,t:null,m:new Set(),q:null,duo:false};
+const soloDos=g=>{const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
 const PT=[20,45,60,90,120,180].map(n=>["hasta "+n+" minutos por juego",String(n)]);
 const MODOS=["Cooperativo", "Competitivo", "En equipos", "Roles ocultos", "Solitario"];
 const fmodo=$("#f-modo");
@@ -6327,7 +6328,7 @@ function pasaTiempo(g){return !F.t||F.t==="999"||g.tiempo.libre||(g.tiempo.hasta
 function candidatos(){
  if(F.p>=13&&!$("#jugadores-exactos").checkValidity())return [];
  const q=norm(F.q||"");
- return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>norm(s).includes(q))));
+ return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>norm(s).includes(q))));
 }
 function parejasCompatibles(vis){
  const result=[];
@@ -6343,13 +6344,13 @@ function aplicar(){
  const vis=candidatos(),codes=new Set(vis.map(g=>g.c));
  document.querySelectorAll("#programa .fila[data-i]").forEach(row=>{const g=JUEGOS[+row.dataset.i];row.classList.toggle("oculta",!g||!codes.has(g.c));});
  const count=$("#cuenta"),vacio=$("#vacio");if(count)count.textContent=vis.length;if(vacio)vacio.hidden=vis.length>0;
- const parts=[];if(F.p)parts.push(`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.q)parts.push(`búsqueda: «${F.q}»`);
+ const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.q)parts.push(`búsqueda: «${F.q}»`);
  const ticket=$("#tk-texto");if(ticket){ticket.replaceChildren(document.createTextNode(parts.length?"ENTRADA — ":"ENTRADA GENERAL — "));const b=document.createElement("b");b.textContent=parts.length?parts.join(" · "):"SIN FILTROS";ticket.appendChild(b);}
  const rf=$("#resultado-filtros");if(rf)rf.textContent=`Mostrando ${vis.length} ${vis.length===1?"función disponible":"funciones disponibles"}${parts.length?" para "+parts.join(" · "):""}.${F.t&&F.t!=="999"?" Se toma la duración máxima indicada; los juegos de tiempo libre se pueden adaptar.":""}`;
  const single=$("#qjugar"),double=$("#qdoble");if(single)single.disabled=!vis.length;
  const hasPair=vis.length>=2&&parejasCompatibles(vis).length>0;
  if(double){double.disabled=!hasPair;const ayuda=$("#ayuda-doble");if(ayuda)ayuda.textContent=hasPair?"Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.":!vis.length?"No hay juegos con estos filtros. Probá cambiar una opción.":vis.length===1?"Hace falta al menos un juego más para armar el programa doble.":"No hay dos juegos compatibles con la misma cantidad de personas. Probá cambiar un filtro.";double.title=hasPair?"Armar programa doble":!vis.length?"No hay funciones disponibles":vis.length===1?"Se necesitan dos funciones":"No hay dos funciones para una misma cantidad de personas";}
- $("#f-jug").value=F.p>=13?"more":F.p?String(F.p):"";
+ $("#f-jug").value=F.duo?"2x":F.p>=13?"more":F.p?String(F.p):"";
  $("#f-tiempo").value=F.t||"";
  $("#f-modo").value=[...F.m][0]||"";
  $("#ayuda-modo").textContent=AYUDA_MODOS[$("#f-modo").value]||"Todas: mostrá cualquier forma de jugar.";
@@ -6360,12 +6361,13 @@ function aplicar(){
  restripe();cineList(cineBefore);
 }
 function cambiarFiltros(){clearTimeout(consultaTimer);consultaTimer=null;cancelarRecomendacion();aplicar();}
-function resetTodo(){F.p=F.t=F.q=null;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
+function resetTodo(){F.p=F.t=F.q=null;F.duo=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
 $("#resetf")?.addEventListener("click",resetTodo);
 document.addEventListener("click",e=>{if(e.target.closest("#resetf2"))resetTodo();});
 $("#f-jug").addEventListener("change",e=>{
  const v=e.target.value;
- if(v==="more"){const n=$("#jugadores-exactos").valueAsNumber;F.p=Number.isSafeInteger(n)&&n>=13?n:13;$("#jugadores-exactos").value=String(F.p);}else F.p=v?Number(v):null;
+ if(v==="more"){const n=$("#jugadores-exactos").valueAsNumber;F.p=Number.isSafeInteger(n)&&n>=13?n:13;$("#jugadores-exactos").value=String(F.p);}else F.p=v==="2x"?2:v?Number(v):null;
+ F.duo=v==="2x";
  cambiarFiltros();if(v==="more")$("#jugadores-exactos").focus();
 });
 $("#f-tiempo").addEventListener("change",e=>{F.t=e.target.value||null;cambiarFiltros();});
