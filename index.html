@@ -480,6 +480,8 @@ header{
 .detalle-juego{margin-top:18px;padding:18px 0 2px 18px;border-left:2px solid var(--oro)}
 .detalle-juego p{font-size:.88rem;color:var(--humo);margin:0 0 16px;line-height:1.62}
 .laurel{position:absolute;z-index:4;left:0;right:0;bottom:14px;display:flex;justify-content:center;align-items:flex-end;gap:4px;padding:0 16px;pointer-events:none}
+.laurel.l-izq{justify-content:flex-start}
+.laurel.l-der{justify-content:flex-end}
 .lobby .laurel{left:auto;right:16px;bottom:auto;top:50%;transform:translateY(-50%);padding:0}
 .lobby .laurel .fest+.fest{display:none}
 .fest{position:relative;display:flex;align-items:center;color:var(--orovivo);pointer-events:auto;filter:drop-shadow(0 1px 1px rgba(0,0,0,.95)) drop-shadow(0 0 8px rgba(0,0,0,.7))}
@@ -1401,7 +1403,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="detalle-juego" hidden="" id="detalle-g-c06"><p>Cada caja ofrece casos que se resuelven leyendo entradas, consultando periódicos y relacionando información. No hay dados: la dificultad está en decidir a quién visitar y qué detalles importan. Al cerrar la investigación se responden preguntas y se compara el resultado con Holmes. Conocer la solución reduce el misterio, por lo que cada caso tiene una rejugabilidad limitada.</p><div class="detalle-grid"><div><strong>Ideal para</strong><span>grupos que disfruten leer, tomar notas y discutir hipótesis juntos</span></div><div><strong>No ideal si</strong><span>quieren acción frecuente o repetir casos sin conocer la solución</span></div><div><strong>Sensación</strong><span>lectura, conexiones y una pista que cambia todo</span></div><div><strong>Premios</strong><span>Spiel des Jahres 1985<br>As d'Or 2012 · Expertos</span></div></div></div>
 </div>
 </article><article class="afiche rev" id="g-c07" style="--d:0ms">
-<figure class="acover"><img alt="Tapa de Pandemic" loading="lazy" onerror="this.closest('.acover').classList.add('falla')" src="img/C-07.jpg"><span class="ph"><span class="phl">P</span><span class="phs">✦</span><span class="phc">FUNCIÓN C·07</span></span><div class="laurel"><div class="fest" title="Ganador: Golden Geek 2009 · Mejor Familiar"><svg class="lr-l" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg><span class="ft"><span class="f-g">Ganador</span><b>Golden<br>Geek</b><small>Mejor Familiar</small><i>2009</i></span><svg class="lr-r" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg></div></div></figure>
+<figure class="acover"><img alt="Tapa de Pandemic" loading="lazy" onerror="this.closest('.acover').classList.add('falla')" src="img/C-07.jpg"><span class="ph"><span class="phl">P</span><span class="phs">✦</span><span class="phc">FUNCIÓN C·07</span></span><div class="laurel l-izq"><div class="fest" title="Ganador: Golden Geek 2009 · Mejor Familiar"><svg class="lr-l" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg><span class="ft"><span class="f-g">Ganador</span><b>Golden<br>Geek</b><small>Mejor Familiar</small><i>2009</i></span><svg class="lr-r" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg></div></div></figure>
 <div class="acuerpo">
 <div class="codigo">C·07 · Thriller sanitario · Favorito</div>
 <h3>Pandemic</h3>
@@ -3422,7 +3424,8 @@ const JUEGOS=[
       "hasta": 60,
       "libre": false
     },
-    "cajas": 1
+    "cajas": 1,
+    "lpos": "izq"
   },
   {
     "c": "C·08",
@@ -6777,7 +6780,7 @@ function laurelHTML(g){
   const svg=k=>`<svg class="lr-${k}" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"/></svg>`;
   const uno=([p,a,c])=>{const lin=PREMIO_CORTO[p]||[p];
     return `<div class="fest" title="Ganador: ${esc(p)} ${a}${c?` · ${esc(c)}`:""}">${svg("l")}<span class="ft"><span class="f-g">Ganador</span><b>${lin.map(esc).join("<br/>")}</b>${c?`<small>${esc(c)}</small>`:""}<i>${a}</i></span>${svg("r")}</div>`;};
-  return `<div class="laurel${elegidos.length>1?" doble":""}">${elegidos.map(uno).join("")}</div>`;
+  return `<div class="laurel${elegidos.length>1?" doble":""}${g.lpos?` l-${g.lpos}`:""}">${elegidos.map(uno).join("")}</div>`;
 }
 function premiosFicha(g){
   const l=PREMIOS[g.c];if(!l)return "";
