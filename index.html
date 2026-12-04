@@ -832,7 +832,7 @@ button:disabled{opacity:.55;cursor:not-allowed}#print-contexto{padding:12px 40px
 .boleteria .filtros{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:26px}
 .boleteria .fgrupo{min-width:0}.boleteria .flabel{display:block;font-size:.875rem;letter-spacing:.025em;text-transform:none;line-height:1.5;margin-bottom:9px}.boleteria .opcional{color:var(--humo);font-family:var(--grotesk);font-size:.8rem;margin-left:8px}
 .fselect{width:100%;min-height:50px;padding:12px 30px 12px 14px;border:1px solid var(--linea-oro);border-radius:0;background:#0F0A06;color:var(--marfil);font-family:var(--grotesk);font-size:1rem;line-height:1.5;color-scheme:dark;cursor:pointer}.fselect option{background:#0F0A06;color:var(--marfil)}.fselect:focus-visible{outline:2px solid var(--orovivo);outline-offset:3px}.fayuda{margin:9px 0 0;color:var(--humo);font-family:var(--grotesk);font-size:.875rem;line-height:1.55;letter-spacing:normal;text-transform:none}
-.boleteria .fgrupo-accion{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--linea-oro-suave);padding-top:24px}.boleteria .fgrupo-accion button{width:100%;white-space:normal;min-height:54px;letter-spacing:.07em;font-size:.875rem}.boleteria #jugadores-extra{margin-top:16px}.boleteria #jugadores-extra label{font-size:.875rem;line-height:1.5;margin-bottom:8px}.boleteria #jugadores-exactos{font-size:1rem;min-height:48px}.boleteria #jugadores-exactos[aria-invalid="true"]{border-color:var(--carmesivivo)}.boleteria .ayuda.guia{font-size:1rem;max-width:760px}.boleteria .resultado-filtros{font-family:var(--grotesk);font-size:.875rem;letter-spacing:normal}.boleteria .fbuscar{margin-bottom:28px}
+.boleteria .fgrupo-accion{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,520px);justify-content:center;text-align:center;gap:24px;border-top:1px solid var(--linea-oro-suave);padding-top:24px}.boleteria .fgrupo-accion button{width:100%;white-space:normal;min-height:54px;letter-spacing:.07em;font-size:.875rem}.boleteria #jugadores-extra{margin-top:16px}.boleteria #jugadores-extra label{font-size:.875rem;line-height:1.5;margin-bottom:8px}.boleteria #jugadores-exactos{font-size:1rem;min-height:48px}.boleteria #jugadores-exactos[aria-invalid="true"]{border-color:var(--carmesivivo)}.boleteria .ayuda.guia{font-size:1rem;max-width:760px}.boleteria .resultado-filtros{font-family:var(--grotesk);font-size:.875rem;letter-spacing:normal}.boleteria .fbuscar{margin-bottom:28px}
 @media(max-width:900px){.boleteria .filtros{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.boleteria .filtros,.boleteria .fgrupo-accion{grid-template-columns:1fr;gap:22px}.boleteria .fgrupo:nth-child(3){grid-column:auto}.boleteria .fgrupo-accion{gap:18px}.boleteria .ticket{padding:15px;gap:15px}.boleteria .tk{overflow-wrap:anywhere}}
 </style>
@@ -987,7 +987,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="etiqueta">Antes de entrar a sala</div>
 <h2>Coco toma la entrada</h2>
 <p class="lead">Dicen que una noche siguió el olor a cartón nuevo, se sentó junto a la estantería y desde entonces decide qué función merece cada mesa.</p>
-<p>Recorré las siete salas y abrí la <b>Ficha técnica</b> para conocer cada juego. En la <a href="#cartelera">Boletería</a> podés filtrar por personas, tiempo y experiencia buscada. Si todavía no se deciden, Coco recomienda un juego o arma un programa doble.</p>
+<p>Recorré las siete salas y abrí la <b>Ficha técnica</b> para conocer cada juego. En la <a href="#cartelera">Boletería</a> podés filtrar por personas, tiempo y experiencia buscada. Si todavía no se deciden, Coco les recomienda un juego.</p>
 <div class="coco-acciones"><a href="#cartelera">Ir a la boletería</a><a class="sec" href="#accesos-salas">Recorrer las salas</a></div>
 </div>
 </div>
@@ -2859,7 +2859,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fgrupo"><label class="flabel" for="f-modo">¿Qué experiencia buscan?</label><select id="f-modo" class="fselect" aria-describedby="ayuda-modo"><option value="">Todas</option><option value="Cooperativo">Cooperativo</option><option value="Competitivo">Competitivo</option><option value="En equipos">En equipos</option><option value="Roles ocultos">Roles ocultos</option><option value="Solitario">Solitario</option></select><p class="fayuda" id="ayuda-modo" aria-live="polite">Todas: mostrá cualquier forma de jugar.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-comp">¿Cuánta complejidad de reglas?</label><select id="f-comp" class="fselect" aria-describedby="ayuda-comp"><option value="">Cualquier complejidad</option><option value="1">Muy liviano · ◆</option><option value="2">Liviano · ◆◆</option><option value="3">Medio · ◆◆◆</option><option value="4">Exigente · ◆◆◆◆</option><option value="5">Muy exigente · ◆◆◆◆◆</option></select><p class="fayuda" id="ayuda-comp" aria-live="polite">Cuánto cuesta aprender y explicar las reglas, no la tensión de la partida.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-sala">¿En qué sala?</label><select id="f-sala" class="fselect" aria-describedby="ayuda-sala"><option value="">Todas las salas</option><option value="t">Terror &amp; Suspenso</option><option value="c">Aventura Cooperativa</option><option value="e">Estrategia &amp; Conquista</option><option value="g">La Mesa Grande</option><option value="l">Rápidos &amp; Livianos</option><option value="s">La Sobremesa</option><option value="k">Los Clásicos</option></select><p class="fayuda" id="ayuda-sala">Para quedarse en un género: terror, cooperativos, estrategia y demás.</p></div>
-<div class="fgrupo fgrupo-accion"><div><button class="qjugar" id="qjugar" title="Elegir un juego entre los resultados" type="button" aria-describedby="ayuda-uno">🎟️ Que Coco elija un juego</button><p class="fayuda" id="ayuda-uno">Una recomendación entre los juegos de la lista.</p></div><div><button class="qdoble" id="qdoble" title="Elegir dos juegos para la misma mesa" type="button" aria-describedby="ayuda-doble">🎬 Programa doble · 2 juegos</button><p class="fayuda" id="ayuda-doble">Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.</p></div></div>
+<div class="fgrupo fgrupo-accion"><div><button class="qjugar" id="qjugar" title="Elegir un juego entre los resultados" type="button" aria-describedby="ayuda-uno">🎟️ Que Coco elija un juego</button><p class="fayuda" id="ayuda-uno">Una recomendación entre los juegos de la lista.</p></div></div>
 </div>
 <div class="ticket">
 <span class="tk" id="tk-texto">ENTRADA GENERAL — <b>SIN FILTROS</b></span>
@@ -7674,14 +7674,7 @@ function candidatos(){
  const q=norm(F.q||"");
  return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaComp(g)&&(!F.s||g.sala===F.s)&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>coincide(s,q))));
 }
-function parejasCompatibles(vis){
- const result=[];
- for(let i=0;i<vis.length;i++)for(let j=i+1;j<vis.length;j++){
-  const a=rangoJugadores(vis[i]),b=rangoJugadores(vis[j]);
-  if(Math.max(a[0],b[0])<=Math.min(a[1]??Infinity,b[1]??Infinity))result.push([vis[i],vis[j]]);
- }
- return result;
-}
+
 function restripe(){let i=0;document.querySelectorAll("#programa .fila[data-i]").forEach(row=>{if(!row.classList.contains("oculta"))row.classList.toggle("alt",i++%2===1);});}
 function aplicar(){
  const cineBefore=cineRows();
@@ -7691,9 +7684,7 @@ function aplicar(){
  const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.s)parts.push(`sala ${SALA_TXT[F.s]||""}`);if(F.c)parts.push(COMP_TXT[F.c]);if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
  const ticket=$("#tk-texto");if(ticket){ticket.replaceChildren(document.createTextNode(parts.length?"ENTRADA — ":"ENTRADA GENERAL — "));const b=document.createElement("b");b.textContent=parts.length?parts.join(" · "):"SIN FILTROS";ticket.appendChild(b);}
  const rf=$("#resultado-filtros");if(rf)rf.textContent=`Mostrando ${vis.length} ${vis.length===1?"función disponible":"funciones disponibles"}${parts.length?" para "+parts.join(" · "):""}.${F.t&&F.t!=="999"?" Se toma la duración máxima indicada; los juegos de tiempo libre se pueden adaptar.":""}`;
- const single=$("#qjugar"),double=$("#qdoble");if(single)single.disabled=!vis.length;
- const hasPair=vis.length>=2&&parejasCompatibles(vis).length>0;
- if(double){double.disabled=!hasPair;const ayuda=$("#ayuda-doble");if(ayuda)ayuda.textContent=hasPair?"Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.":!vis.length?"No hay juegos con estos filtros. Probá cambiar una opción.":vis.length===1?"Hace falta al menos un juego más para armar el programa doble.":"No hay dos juegos compatibles con la misma cantidad de personas. Probá cambiar un filtro.";double.title=hasPair?"Armar programa doble":!vis.length?"No hay funciones disponibles":vis.length===1?"Se necesitan dos funciones":"No hay dos funciones para una misma cantidad de personas";}
+ const single=$("#qjugar");if(single)single.disabled=!vis.length;
  $("#f-jug").value=F.duo?"2x":F.p>=13?"more":F.p?String(F.p):"";
  $("#f-tiempo").value=F.t||"";
  $("#f-modo").value=[...F.m][0]||"";
@@ -7834,46 +7825,13 @@ const COCO=(()=>{
   opciones=preferir(opciones,g=>!e.ultimos.has(g.c));
   return desempatar(mejores(opciones,g=>ajuste(g,e)));
  }
- function ordenarPrograma(pareja){
-  return pareja.slice().sort((a,b)=>{
-   const da=duracion(a),db=duracion(b);
-   // No inventa una duración para clasificar campañas o tiempo libre.
-   if(da===null&&db!==null)return 1;
-   if(db===null&&da!==null)return -1;
-   return (da!==null&&db!==null?da-db:0)||a.int-b.int;
-  });
- }
- function programa(vis){
-  let opciones=parejasCompatibles(vis).map(ordenarPrograma);
-  if(!opciones.length)return null;
-  const e=estado();
-  opciones=preferir(opciones,p=>{
-   const personas=F.p||Math.max(...p.map(g=>rangoJugadores(g)[0]));
-   return p.every(g=>!compartido(g,personas));
-  });
-  opciones=preferir(opciones,([a,b])=>serie(a)!==serie(b));
-  opciones=novedad(opciones,p=>e.programas.get(firma(p.map(g=>g.c)))??-1);
-  opciones=mejores(opciones,p=>p.filter(g=>e.juegos.has(g.c)).length,true);
-  opciones=mejores(opciones,p=>p.filter(g=>e.ultimos.has(g.c)).length,true);
-  return desempatar(mejores(opciones,([a,b])=>{
-   const da=duracion(a),db=duracion(b);
-   let puntos=ajuste(a,e)+ajuste(b,e);
-   if(da!==null&&da<=30)puntos+=4;
-   if(a.int<=2)puntos+=3;
-   if(a.int<=b.int)puntos+=2;
-   if(da!==null&&db!==null&&db>=da+15)puntos+=2;
-   if(da!==null&&db!==null)puntos+=2;
-   if(a.sala!==b.sala)puntos+=1;
-   return puntos;
-  }));
- }
  function recordar(...juegos){
   const c=juegos.map(g=>g.c);
   if(!c.length||c.length>2||new Set(c).size!==c.length||!c.every(id=>codigos.has(id)))return;
   historial.push(c);historial=historial.slice(-LIMITE);
   try{sessionStorage.setItem(CLAVE,JSON.stringify({v:1,historial}));}catch(_){/* La memoria local sigue activa. */}
  }
- return Object.freeze({elegir,programa,recordar});
+ return Object.freeze({elegir,recordar});
 })();
 function fraseAcomodador(g){return FRASES_ACOMODADOR[g.c]||"Coco olfateó todas las cajas, se sentó frente a esta y no se movió más. En idioma salchicha, eso es un sí rotundo.";}
 function ruletaCoco(juegos,final){
@@ -7912,21 +7870,7 @@ $("#qjugar")?.addEventListener("click",()=>{
  });
 });
 
-/* ============ DOBLE FUNCIÓN ============ */
-const estimado=g=>g.tiempo.hasta??g.tiempo.desde??30;
-const hhmm=m=>`${Math.floor(m/60)%24}:${String(m%60).padStart(2,"0")}`;
-$("#qdoble")?.addEventListener("click",()=>{
- const vis=candidatos(),pareja=COCO.programa(vis);if(!pareja){cancelarRecomendacion();return;}
- const [apertura,central]=pareja;
- const t0=21*60,t1=Math.ceil((t0+estimado(apertura)+15)/5)*5;
- const ra=rangoJugadores(apertura),rb=rangoJugadores(central),desde=Math.max(ra[0],rb[0]),hasta=Math.min(ra[1]??Infinity,rb[1]??Infinity);
- const personas=F.p?`${F.p} personas`:desde===hasta?`${desde} ${desde===1?"persona":"personas"}`:hasta===Infinity?`${desde} o más personas`:`${desde}–${hasta} personas`;
- const flexible=!apertura.tiempo.hasta||!central.tiempo.hasta;
- ruletaCoco(vis,()=>{
-  mostrarTicket(`<div class="rt-cargo">🎬 Programa doble de la casa · ${personas}</div><div class="rt-acto">${miniDe(apertura)}<span class="rt-hora">${hhmm(t0)}</span><span class="rt-acto-tx"><b>${esc(apertura.n)}</b><i>${apertura.c} · ${apertura.min} · ${apertura.int}/5 · de apertura, para entrar en clima</i><a href="#${gid(apertura.c)}">Ver ficha de apertura →</a></span></div><div class="rt-inter">— intermedio de 15 minutos · pochoclo para ustedes, un bocadito para el acomodador —</div><div class="rt-acto">${miniDe(central)}<span class="rt-hora">${hhmm(t1)}${flexible?" aprox.":""}</span><span class="rt-acto-tx"><b>${esc(central.n)}</b><i>${central.c} · ${central.min} · ${central.int}/5 · función central de la noche</i></span></div><p>${esc(fraseAcomodador(central))}</p><a href="#${gid(central.c)}">Ver la ficha de la función central →</a>`);
-  COCO.recordar(apertura,central);
- });
-});
+
 aplicar();
 /* ============ CONTADOR DE TAQUILLA ============ */
 seguro("contador-taquilla",function(){
