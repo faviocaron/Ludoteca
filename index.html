@@ -2852,9 +2852,6 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <h3>Boletería</h3>
 <p class="ayuda guia">Elegí solo lo que ya sepan: cuántas personas van a jugar, cuánto tiempo tienen y qué experiencia buscan. <b>La lista se actualiza sola.</b> Podés elegir un juego de la lista o dejar que Coco decida.</p>
 <div class="avisojs">Este visor no ejecuta los filtros. Para usar la boletería, abrí el archivo en Chrome o Safari (menú → «Abrir en el navegador»). Mientras tanto, la cartelera completa está acá abajo, con todos los datos a la vista.</div>
-<div class="fbuscar">
-<label class="flabel" for="q">¿Buscás un juego en particular? <span class="opcional">Opcional</span></label><input aria-describedby="ayuda-busqueda" autocomplete="off" id="q" placeholder="Escribí un nombre, por ejemplo: Paleo" type="search"><p class="fayuda" id="ayuda-busqueda">Dejalo vacío para ver todos los juegos que coincidan con tus filtros.</p>
-</div>
 <label class="fcheck" for="f-premio"><input id="f-premio" type="checkbox"> Solo premiados <span class="fcheck-ayuda">Juegos con al menos un premio en su ficha</span></label>
 <div class="filtros">
 <div class="fgrupo"><label class="flabel" for="f-jug">¿Cuántas personas van a jugar?</label><select id="f-jug" class="fselect" aria-describedby="ayuda-jugadores"><option value="">Cualquier cantidad</option><option value="1">1 persona · solitario</option><option value="2">2 personas</option><option value="2x">2 personas · solo juegos para dos</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option><option value="more">13 o más personas…</option></select><p class="fayuda" id="ayuda-jugadores">Contá personas, no equipos. Incluite a vos.</p><div id="jugadores-extra" hidden><label for="jugadores-exactos">¿Cuántas exactamente?</label><input id="jugadores-exactos" type="number" min="13" step="1" required value="13" inputmode="numeric" aria-describedby="ayuda-exactos"><p class="fayuda" id="ayuda-exactos">Escribí el total de personas, por ejemplo: 16.</p></div></div>
@@ -7726,7 +7723,6 @@ $("#f-premio")?.addEventListener("change",e=>{F.premio=e.target.checked;cambiarF
 $("#f-tiempo").addEventListener("change",e=>{F.t=e.target.value||null;cambiarFiltros();});
 $("#f-modo").addEventListener("change",e=>{F.m.clear();if(e.target.value)F.m.add(e.target.value);cambiarFiltros();});
 $("#jugadores-exactos")?.addEventListener("input",e=>{const value=e.target.valueAsNumber;if(Number.isSafeInteger(value)&&value>=13)F.p=value;cambiarFiltros();});
-$("#q")?.addEventListener("input",e=>{F.q=e.target.value.trim()||null;cambiarFiltros();});
 
 
 /* Buscador de la portada: lleva a la ficha del juego */
