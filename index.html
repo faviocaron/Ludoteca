@@ -1857,7 +1857,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="detalle-juego" hidden="" id="detalle-g-e17"><p>La ronda comienza con una subasta que reparte el acceso a acciones vinculadas con cada dios. Después desarrollás tus islas, movés ejércitos y flotas o recurrís a criaturas mitológicas. En el juego base buscás controlar dos metrópolis al terminar la ronda. Titans incorpora un mapa y reglas propios, con titanes que amplían las posibilidades de movimiento terrestre.</p><div class="detalle-grid"><div><strong>Ideal para</strong><span>mesas que disfruten subastas tensas y conflictos en un mapa compartido</span></div><div><strong>No ideal si</strong><span>prefieren ejecutar sus planes sin que una puja los limite</span></div><div><strong>Sensación</strong><span>monedas comprometidas, islas codiciadas y favores divinos</span></div><div><strong>Premios</strong><span><span class="nomtit">Nominaciones</span><span class="nom">As d'Or 2011 · Juego del Año<br>Golden Geek 2010 · Mejor Arte y Presentación</span></span></div></div></div>
 </div>
 </article><article class="afiche rev" id="g-e18" style="--d:220ms">
-<figure class="acover"><img alt="Tapa de King of Tokyo" loading="lazy" onerror="this.closest('.acover').classList.add('falla')" src="img/E-18.jpg"><span class="ph"><span class="phl">K</span><span class="phs">✦</span><span class="phc">FUNCIÓN E·18</span></span><div class="laurel"><div class="fest" title="Ganador: Golden Geek 2012 · Mejor Familiar"><svg class="lr-l" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg><span class="ft"><span class="f-g">Ganador</span><b><span>Golden Geek</span></b><small>Mejor Familiar</small><i>2012</i></span><svg class="lr-r" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg></div></div></figure>
+<figure class="acover"><img alt="Tapa de King of Tokyo" loading="lazy" onerror="this.closest('.acover').classList.add('falla')" src="img/E-18.jpg"><span class="ph"><span class="phl">K</span><span class="phs">✦</span><span class="phc">FUNCIÓN E·18</span></span><div class="laurel doble"><div class="fest" title="Ganador: Golden Geek 2012 · Mejor Familiar"><svg class="lr-l" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg><span class="ft"><span class="f-g">Ganador</span><b><span>Golden Geek</span></b><small>Mejor Familiar</small><i>2012</i></span><svg class="lr-r" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg></div><div class="fest" title="Ganador: Dice Tower Award 2011 · Mejor Juego Familiar"><svg class="lr-l" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg><span class="ft"><span class="f-g">Ganador</span><b><span>Dice Tower</span></b><small>Mejor Juego Familiar</small><i>2011</i></span><svg class="lr-r" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"></use></svg></div></div></figure>
 <div class="acuerpo">
 <div class="codigo">E·18 · Pelea de kaijus</div>
 <h3>King of Tokyo</h3>
@@ -3973,6 +3973,7 @@ const JUEGOS=[
   {
     "c": "E·18",
     "n": "King of Tokyo",
+    "ltodos": 1,
     "tapa": "img/E-18.jpg",
     "sala": "e",
     "jug": [
@@ -7745,7 +7746,7 @@ const PREMIO_CORTO={"Spiel des Jahres":["Spiel des","Jahres"],"Kennerspiel des J
 function laurelHTML(g){
   const l=PREMIOS[g.c];if(!l)return "";
   const elegidos=[l[0]],max=g.lmax||2;
-  if(PREMIO_MAYOR.has(l[0][0]))for(const x of l){if(elegidos.length>=max)break;if(PREMIO_MAYOR.has(x[0])&&!elegidos.some(e=>e[0]===x[0]))elegidos.push(x);}
+  if(PREMIO_MAYOR.has(l[0][0])||g.ltodos)for(const x of l){if(elegidos.length>=max)break;if((g.ltodos||PREMIO_MAYOR.has(x[0]))&&!elegidos.some(e=>e[0]===x[0]))elegidos.push(x);}
   const svg=k=>`<svg class="lr-${k}" viewBox="0 0 44 110" aria-hidden="true" focusable="false"><use href="#rama"/></svg>`;
   const uno=([p,a,c])=>{const lin=PREMIO_CORTO[p]||[p];
     return `<div class="fest" title="Ganador: ${esc(p)} ${a}${c?` · ${esc(c)}`:""}">${svg("l")}<span class="ft"><span class="f-g">Ganador</span><b>${lin.map(t=>`<span>${esc(t)}</span>`).join("")}</b>${c?`<small>${esc(c)}</small>`:""}<i>${a}</i></span>${svg("r")}</div>`;};
