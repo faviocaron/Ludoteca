@@ -829,11 +829,11 @@ button:disabled{opacity:.55;cursor:not-allowed}#print-contexto{padding:12px 40px
 @media print{.fila>span:nth-child(4){display:block!important}.programa{padding:12px 0}.fila{grid-template-columns:45px minmax(0,1fr) 100px 64px 70px 83px!important;gap:7px;font-size:9px}.fila.head{font-size:8px}.fila .nom small{font-size:8px}.hoja-cab{padding:12px 0}#print-contexto{padding-left:0}.fila .nom a{color:#000}}
 
 /* Boletería: selección simple, instrucciones próximas a cada control. */
-.boleteria .filtros{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:26px}
+.boleteria .filtros{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:26px}
 .boleteria .fgrupo{min-width:0}.boleteria .flabel{display:block;font-size:.875rem;letter-spacing:.025em;text-transform:none;line-height:1.5;margin-bottom:9px}.boleteria .opcional{color:var(--humo);font-family:var(--grotesk);font-size:.8rem;margin-left:8px}
 .fselect{width:100%;min-height:50px;padding:12px 30px 12px 14px;border:1px solid var(--linea-oro);border-radius:0;background:#0F0A06;color:var(--marfil);font-family:var(--grotesk);font-size:1rem;line-height:1.5;color-scheme:dark;cursor:pointer}.fselect option{background:#0F0A06;color:var(--marfil)}.fselect:focus-visible{outline:2px solid var(--orovivo);outline-offset:3px}.fayuda{margin:9px 0 0;color:var(--humo);font-family:var(--grotesk);font-size:.875rem;line-height:1.55;letter-spacing:normal;text-transform:none}
 .boleteria .fgrupo-accion{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--linea-oro-suave);padding-top:24px}.boleteria .fgrupo-accion button{width:100%;white-space:normal;min-height:54px;letter-spacing:.07em;font-size:.875rem}.boleteria #jugadores-extra{margin-top:16px}.boleteria #jugadores-extra label{font-size:.875rem;line-height:1.5;margin-bottom:8px}.boleteria #jugadores-exactos{font-size:1rem;min-height:48px}.boleteria #jugadores-exactos[aria-invalid="true"]{border-color:var(--carmesivivo)}.boleteria .ayuda.guia{font-size:1rem;max-width:760px}.boleteria .resultado-filtros{font-family:var(--grotesk);font-size:.875rem;letter-spacing:normal}.boleteria .fbuscar{margin-bottom:28px}
-@media(max-width:900px){.boleteria .filtros{grid-template-columns:1fr 1fr}.boleteria .fgrupo:nth-child(3){grid-column:1/-1}}
+@media(max-width:900px){.boleteria .filtros{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.boleteria .filtros,.boleteria .fgrupo-accion{grid-template-columns:1fr;gap:22px}.boleteria .fgrupo:nth-child(3){grid-column:auto}.boleteria .fgrupo-accion{gap:18px}.boleteria .ticket{padding:15px;gap:15px}.boleteria .tk{overflow-wrap:anywhere}}
 </style>
 <noscript><style>.rev{opacity:1!important;transform:none!important}</style></noscript>
@@ -1026,7 +1026,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>90–180′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◆</span> intenso</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◆</span> muy exigente</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 <span class="expchip">Expansión: Aftermath</span>
@@ -1043,7 +1043,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>90–180′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◆</span> intenso</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◆</span> muy exigente</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -1060,7 +1060,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>90–180′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◆</span> intenso</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◆</span> muy exigente</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -1077,7 +1077,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>90–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1094,7 +1094,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>90–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1111,7 +1111,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1 jugador; compartido entre 2</span>
 <span><span class="k">Duración</span>30–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Solitario</span>
 </div>
 <span class="expchip">15 películas en el archivo</span>
@@ -1128,7 +1128,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–4 jugadores</span>
 <span><span class="k">Duración</span>60–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◆</span> intenso</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◆</span> muy exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1145,7 +1145,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>120–180′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1162,7 +1162,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1179,7 +1179,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–6 jugadores</span>
 <span><span class="k">Duración</span>45–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1196,7 +1196,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–6 jugadores</span>
 <span><span class="k">Duración</span>60–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1213,7 +1213,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>60–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -1230,7 +1230,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–6 jugadores</span>
 <span><span class="k">Duración</span>60–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -1247,7 +1247,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>20–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1264,7 +1264,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>40–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1281,7 +1281,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–7 jugadores</span>
 <span><span class="k">Duración</span>45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1298,7 +1298,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–8 jugadores</span>
 <span><span class="k">Duración</span>90–240′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1315,7 +1315,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–6 jugadores</span>
 <span><span class="k">Duración</span>45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1343,7 +1343,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>60–150′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1360,7 +1360,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–4 jugadores</span>
 <span><span class="k">Duración</span>60–120′ por sesión</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 <span class="expchip">2 expansiones</span>
@@ -1377,7 +1377,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–5 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1394,7 +1394,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1411,7 +1411,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–4 jugadores</span>
 <span><span class="k">Duración</span>45–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 <span class="expchip">4 expansiones</span>
@@ -1428,7 +1428,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–8 jugadores</span>
 <span><span class="k">Duración</span>90–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 <span class="expchip">4 cajas de casos</span>
@@ -1445,7 +1445,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>45–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 <span class="expchip">3 expansiones</span>
@@ -1462,7 +1462,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>60–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1479,7 +1479,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -1507,7 +1507,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1524,7 +1524,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>150–180′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◆</span> intenso</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◆</span> muy exigente</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1541,7 +1541,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>60–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">2 expansiones · hasta 5 jugadores</span>
@@ -1558,7 +1558,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>90–120′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◆◇</span> exigente</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1575,7 +1575,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–6 jugadores</span>
 <span><span class="k">Duración</span>60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1592,7 +1592,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–5 jugadores</span>
 <span><span class="k">Duración</span>60–75′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">+ aves de América</span>
@@ -1609,7 +1609,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>45–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1626,7 +1626,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1643,7 +1643,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1660,7 +1660,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–7 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1677,7 +1677,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1694,7 +1694,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–4 jugadores</span>
 <span><span class="k">Duración</span>25–30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">+ Athena</span>
@@ -1711,7 +1711,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1728,7 +1728,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>45–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1745,7 +1745,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>30–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">Edición Refresh 2025</span>
@@ -1762,7 +1762,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>35′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1779,7 +1779,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>60–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">+ Titans</span>
@@ -1796,7 +1796,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>15–20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1813,7 +1813,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>40′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1830,7 +1830,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">Ultimate · 3 expansiones</span>
@@ -1847,7 +1847,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>45–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">+ Monster Pack</span>
@@ -1864,7 +1864,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1881,7 +1881,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–6 jugadores</span>
 <span><span class="k">Duración</span>75–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">+ ampliación 5/6 jugadores</span>
@@ -1898,7 +1898,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1915,7 +1915,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–5 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1932,7 +1932,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>120′+</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -1960,7 +1960,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>5–11 jugadores</span>
 <span><span class="k">Duración</span>45–90′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◆◇◇</span> medio</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -1977,7 +1977,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>15–30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -1994,7 +1994,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–7 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -2011,7 +2011,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–10 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2028,7 +2028,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–8 jugadores</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">5 expansiones de cartas</span>
@@ -2045,7 +2045,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–12 jugadores</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -2062,7 +2062,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–10 jugadores</span>
 <span><span class="k">Duración</span>45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2079,7 +2079,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>8–18 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -2096,7 +2096,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–10 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◆◇◇◇</span> liviano</span>
 <span><span class="k">Modo</span>Roles ocultos</span>
 </div>
 
@@ -2113,7 +2113,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–16 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -2130,7 +2130,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–8 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2147,7 +2147,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>4+ en equipos</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 <span class="expchip">+ 2 expansiones</span>
@@ -2164,7 +2164,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2181,7 +2181,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2198,7 +2198,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–7 jugadores</span>
 <span><span class="k">Duración</span>15–30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2215,7 +2215,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores o equipos</span>
 <span><span class="k">Duración</span>30–45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -2232,7 +2232,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–8 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2249,7 +2249,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>5–30 jugadores</span>
 <span><span class="k">Duración</span>20–40′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2266,7 +2266,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–10 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">Edición Ataúd · 3 mazos</span>
@@ -2283,7 +2283,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–10 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2311,7 +2311,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2328,7 +2328,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–9 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2345,7 +2345,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–18 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2362,7 +2362,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2379,7 +2379,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–6 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2396,7 +2396,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2413,7 +2413,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 <span class="expchip">2 expansiones</span>
@@ -2430,7 +2430,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–4 jugadores</span>
 <span><span class="k">Duración</span>10′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2447,7 +2447,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2464,7 +2464,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>1–6 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2481,7 +2481,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–5 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2498,7 +2498,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2515,7 +2515,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>10′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2532,7 +2532,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>3–8 jugadores</span>
 <span><span class="k">Duración</span>15–20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2549,7 +2549,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>15′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2566,7 +2566,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>30–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2594,7 +2594,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 o más</span>
 <span><span class="k">Duración</span>el que quieran</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -2611,7 +2611,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 o más</span>
 <span><span class="k">Duración</span>el que quieran</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -2628,7 +2628,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 o más</span>
 <span><span class="k">Duración</span>el que quieran</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Cooperativo</span>
 </div>
 
@@ -2656,7 +2656,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2673,7 +2673,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–10 jugadores</span>
 <span><span class="k">Duración</span>30′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2690,7 +2690,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>10′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2707,7 +2707,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2724,7 +2724,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–8 jugadores</span>
 <span><span class="k">Duración</span>90′+</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2741,7 +2741,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>20′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2758,7 +2758,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>a convenir</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2775,7 +2775,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>45′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -2792,7 +2792,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–4 jugadores o equipos</span>
 <span><span class="k">Duración</span>60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -2809,7 +2809,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–9 jugadores</span>
 <span><span class="k">Duración</span>40′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>En equipos</span>
 </div>
 
@@ -2826,7 +2826,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>2–6 jugadores</span>
 <span><span class="k">Duración</span>30–60′</span>
-<span><span class="k">Intensidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
+<span><span class="k">Complejidad</span><span class="rombos">◆◇◇◇◇</span> muy liviano</span>
 <span><span class="k">Modo</span>Competitivo</span>
 </div>
 
@@ -2860,6 +2860,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fgrupo"><label class="flabel" for="f-jug">¿Cuántas personas van a jugar?</label><select id="f-jug" class="fselect" aria-describedby="ayuda-jugadores"><option value="">Cualquier cantidad</option><option value="1">1 persona · solitario</option><option value="2">2 personas</option><option value="2x">2 personas · solo juegos para dos</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 personas</option><option value="6">6 personas</option><option value="7">7 personas</option><option value="8">8 personas</option><option value="9">9 personas</option><option value="10">10 personas</option><option value="11">11 personas</option><option value="12">12 personas</option><option value="more">13 o más personas…</option></select><p class="fayuda" id="ayuda-jugadores">Contá personas, no equipos. Incluite a vos.</p><div id="jugadores-extra" hidden><label for="jugadores-exactos">¿Cuántas exactamente?</label><input id="jugadores-exactos" type="number" min="13" step="1" required value="13" inputmode="numeric" aria-describedby="ayuda-exactos"><p class="fayuda" id="ayuda-exactos">Escribí el total de personas, por ejemplo: 16.</p></div></div>
 <div class="fgrupo"><label class="flabel" for="f-tiempo">¿Cuánto tiempo tienen por juego?</label><select id="f-tiempo" class="fselect" aria-describedby="ayuda-tiempo"><option value="">Sin límite de tiempo</option><option value="20">Hasta 20 minutos</option><option value="45">Hasta 45 minutos</option><option value="60">Hasta 60 minutos</option><option value="90">Hasta 90 minutos</option><option value="120">Hasta 120 minutos</option><option value="180">Hasta 180 minutos</option></select><p class="fayuda" id="ayuda-tiempo">Elegí el máximo disponible. Las duraciones son aproximadas.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-modo">¿Qué experiencia buscan?</label><select id="f-modo" class="fselect" aria-describedby="ayuda-modo"><option value="">Todas</option><option value="Cooperativo">Cooperativo</option><option value="Competitivo">Competitivo</option><option value="En equipos">En equipos</option><option value="Roles ocultos">Roles ocultos</option><option value="Solitario">Solitario</option></select><p class="fayuda" id="ayuda-modo" aria-live="polite">Todas: mostrá cualquier forma de jugar.</p></div>
+<div class="fgrupo"><label class="flabel" for="f-comp">¿Cuánta complejidad de reglas?</label><select id="f-comp" class="fselect" aria-describedby="ayuda-comp"><option value="">Cualquier complejidad</option><option value="1">Muy liviano · ◆</option><option value="2">Algo liviano · hasta ◆◆</option><option value="3">Hasta medio · hasta ◆◆◆</option><option value="4">Hasta exigente · hasta ◆◆◆◆</option><option value="4+">Para jugadores · ◆◆◆◆ o más</option></select><p class="fayuda" id="ayuda-comp" aria-live="polite">Cuánto cuesta aprender y explicar las reglas, no la tensión de la partida.</p></div>
 <div class="fgrupo fgrupo-accion"><div><button class="qjugar" id="qjugar" title="Elegir un juego entre los resultados" type="button" aria-describedby="ayuda-uno">🎟️ Que Coco elija un juego</button><p class="fayuda" id="ayuda-uno">Una recomendación entre los juegos de la lista.</p></div><div><button class="qdoble" id="qdoble" title="Elegir dos juegos para la misma mesa" type="button" aria-describedby="ayuda-doble">🎬 Programa doble · 2 juegos</button><p class="fayuda" id="ayuda-doble">Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.</p></div></div>
 </div>
 <div class="ticket">
@@ -2877,7 +2878,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <span class="hc-meta">El Cine de Coco · Buenos Aires</span>
 <button class="hc-print" type="button">Imprimir programa</button></div>
 <p id="print-contexto">103 funciones · catálogo completo</p><p class="pista">Tocá una función para ir a su ficha · tocá los títulos de columna para ordenar.</p>
-<div class="programa" id="programa"><div id="tabla-programa" role="table" aria-label="Programa de funciones"><div class="fila head" role="row"><span role="columnheader" class=""><button class="th" type="button" data-sort="code">Código<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="nom">Función<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="jug">Jugadores<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="tb">Tiempo<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class="col-int"><button class="th" type="button" data-sort="int">Intensidad<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class="col-modo"><button class="th" type="button" data-sort="modo">Modo<i class="ar" aria-hidden="true"></i></button></span></div><div class="fila" role="row" data-i="0"><span role="cell" class="c">T·01</span><span role="cell" class="nom"><a href="#g-t01">Nemesis</a><small>Terror · Expansión: Aftermath</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: intenso</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="1"><span role="cell" class="c">T·02</span><span role="cell" class="nom"><a href="#g-t02">Nemesis: Lockdown</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: intenso</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="2"><span role="cell" class="c">T·03</span><span role="cell" class="nom"><a href="#g-t03">Nemesis: Retaliation</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: intenso</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="3"><span role="cell" class="c">T·04</span><span role="cell" class="nom"><a href="#g-t04">Cthulhu: Death May Die</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="4"><span role="cell" class="c">T·05</span><span role="cell" class="nom"><a href="#g-t05">Cthulhu: Death May Die — Miedo a lo Desconocido</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="5"><span role="cell" class="c">T·06</span><span role="cell" class="nom"><a href="#g-t06"><span class="fav" aria-label="Favorito">★ </span>Final Girl</a><small>Terror · 15 películas en el archivo</small></span><span role="cell" class="d">1 jugador; compartido entre 2</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Solitario</span></div><div class="fila" role="row" data-i="6"><span role="cell" class="c">T·07</span><span role="cell" class="nom"><a href="#g-t07">Arkham Horror: El Juego de Cartas</a><small>Terror</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">60–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: intenso</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="7"><span role="cell" class="c">T·08</span><span role="cell" class="nom"><a href="#g-t08">Las Mansiones de la Locura</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">120–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="8"><span role="cell" class="c">T·09</span><span role="cell" class="nom"><a href="#g-t09">Terrorscape</a><small>Terror</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="9"><span role="cell" class="c">T·10</span><span role="cell" class="nom"><a href="#g-t10">This War of Mine</a><small>Terror</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">45–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="10"><span role="cell" class="c">T·11</span><span role="cell" class="nom"><a href="#g-t11">Zombicide 2ª ed.</a><small>Terror</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="11"><span role="cell" class="c">T·12</span><span role="cell" class="nom"><a href="#g-t12">Dead of Winter: The Long Night</a><small>Terror</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="12"><span role="cell" class="c">T·13</span><span role="cell" class="nom"><a href="#g-t13">Betrayal at House on the Hill</a><small>Terror</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="13"><span role="cell" class="c">T·14</span><span role="cell" class="nom"><a href="#g-t14">Drácula vs Van Helsing</a><small>Terror</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="14"><span role="cell" class="c">T·15</span><span role="cell" class="nom"><a href="#g-t15">The Night Cage</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">40–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="15"><span role="cell" class="c">T·16</span><span role="cell" class="nom"><a href="#g-t16">Mysterium</a><small>Terror</small></span><span role="cell" class="d">2–7 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="16"><span role="cell" class="c">T·17</span><span role="cell" class="nom"><a href="#g-t17">Sherlock Holmes: Oficina de Investigación</a><small>Terror</small></span><span role="cell" class="d">1–8 jugadores</span><span role="cell" class="d">90–240′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="17"><span role="cell" class="c">T·18</span><span role="cell" class="nom"><a href="#g-t18">Misterio</a><small>Terror</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="18"><span role="cell" class="c">C·01</span><span role="cell" class="nom"><a href="#g-c01">El Señor de los Anillos: El Destino de la Comunidad</a><small>Cooperativos</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">60–150′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="19"><span role="cell" class="c">C·02</span><span role="cell" class="nom"><a href="#g-c02">Sleeping Gods</a><small>Cooperativos · 2 expansiones</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">60–120′ por sesión</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="20"><span role="cell" class="c">C·03</span><span role="cell" class="nom"><a href="#g-c03">La Tripulación: Mar Profundo</a><small>Cooperativos</small></span><span role="cell" class="d">3–5 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="21"><span role="cell" class="c">C·04</span><span role="cell" class="nom"><a href="#g-c04">Caza Bombas</a><small>Cooperativos</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="22"><span role="cell" class="c">C·05</span><span role="cell" class="nom"><a href="#g-c05"><span class="fav" aria-label="Favorito">★ </span>Paleo</a><small>Cooperativos · 4 expansiones</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="23"><span role="cell" class="c">C·06</span><span role="cell" class="nom"><a href="#g-c06"><span class="fav" aria-label="Favorito">★ </span>Sherlock Holmes: Detective Asesor</a><small>Cooperativos · 4 cajas de casos</small></span><span role="cell" class="d">1–8 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="24"><span role="cell" class="c">C·07</span><span role="cell" class="nom"><a href="#g-c07"><span class="fav" aria-label="Favorito">★ </span>Pandemic</a><small>Cooperativos · 3 expansiones</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="25"><span role="cell" class="c">C·08</span><span role="cell" class="nom"><a href="#g-c08">Oltréé</a><small>Cooperativos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="26"><span role="cell" class="c">C·09</span><span role="cell" class="nom"><a href="#g-c09">The Mind</a><small>Cooperativos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="27"><span role="cell" class="c">E·01</span><span role="cell" class="nom"><a href="#g-e01">7 Wonders Duel</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="28"><span role="cell" class="c">E·02</span><span role="cell" class="nom"><a href="#g-e02">Twilight Struggle</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">150–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: intenso</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="29"><span role="cell" class="c">E·03</span><span role="cell" class="nom"><a href="#g-e03">Blood Rage</a><small>Estrategia · 2 expansiones · hasta 5 jugadores</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="30"><span role="cell" class="c">E·04</span><span role="cell" class="nom"><a href="#g-e04">Ankh: Dioses de Egipto</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="31"><span role="cell" class="c">E·05</span><span role="cell" class="nom"><a href="#g-e05">Heat</a><small>Estrategia</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="32"><span role="cell" class="c">E·06</span><span role="cell" class="nom"><a href="#g-e06">Wingspan</a><small>Estrategia · + aves de América</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">60–75′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="33"><span role="cell" class="c">E·07</span><span role="cell" class="nom"><a href="#g-e07">Rebirth</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="34"><span role="cell" class="c">E·08</span><span role="cell" class="nom"><a href="#g-e08">Azul</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="35"><span role="cell" class="c">E·09</span><span role="cell" class="nom"><a href="#g-e09">Clank!</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="36"><span role="cell" class="c">E·10</span><span role="cell" class="nom"><a href="#g-e10">7 Wonders</a><small>Estrategia</small></span><span role="cell" class="d">3–7 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="37"><span role="cell" class="c">E·11</span><span role="cell" class="nom"><a href="#g-e11">Toy Battle</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="38"><span role="cell" class="c">E·12</span><span role="cell" class="nom"><a href="#g-e12">Akropolis</a><small>Estrategia · + Athena</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">25–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="39"><span role="cell" class="c">E·13</span><span role="cell" class="nom"><a href="#g-e13">Tag Team</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="40"><span role="cell" class="c">E·14</span><span role="cell" class="nom"><a href="#g-e14"><span class="fav" aria-label="Favorito">★ </span>Aventureros al Tren: Europa</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="41"><span role="cell" class="c">E·15</span><span role="cell" class="nom"><a href="#g-e15">Memoir '44</a><small>Estrategia · Edición Refresh 2025</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="42"><span role="cell" class="c">E·16</span><span role="cell" class="nom"><a href="#g-e16">Carcassonne</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">35′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="43"><span role="cell" class="c">E·17</span><span role="cell" class="nom"><a href="#g-e17">Cyclades</a><small>Estrategia · + Titans</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="44"><span role="cell" class="c">E·18</span><span role="cell" class="nom"><a href="#g-e18">King of Tokyo Duel</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15–20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="45"><span role="cell" class="c">E·19</span><span role="cell" class="nom"><a href="#g-e19">Dewan</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="46"><span role="cell" class="c">E·20</span><span role="cell" class="nom"><a href="#g-e20">Hive Pocket</a><small>Estrategia · Ultimate · 3 expansiones</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="47"><span role="cell" class="c">E·21</span><span role="cell" class="nom"><a href="#g-e21">Survive the Island</a><small>Estrategia · + Monster Pack</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="48"><span role="cell" class="c">E·22</span><span role="cell" class="nom"><a href="#g-e22">Coffee Rush</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="49"><span role="cell" class="c">E·23</span><span role="cell" class="nom"><a href="#g-e23">Catan</a><small>Estrategia · + ampliación 5/6 jugadores</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">75–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="50"><span role="cell" class="c">E·24</span><span role="cell" class="nom"><a href="#g-e24">Quorum</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="51"><span role="cell" class="c">E·25</span><span role="cell" class="nom"><a href="#g-e25">Quoridor Pac-Man</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="52"><span role="cell" class="c">E·26</span><span role="cell" class="nom"><a href="#g-e26">TEG</a><small>Estrategia</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">120′+</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="53"><span role="cell" class="c">G·01</span><span role="cell" class="nom"><a href="#g-g01">Feed the Kraken</a><small>Mesa grande</small></span><span role="cell" class="d">5–11 jugadores</span><span role="cell" class="d">45–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="54"><span role="cell" class="c">G·02</span><span role="cell" class="nom"><a href="#g-g02">Código Secreto</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="55"><span role="cell" class="c">G·03</span><span role="cell" class="nom"><a href="#g-g03">Just One</a><small>Mesa grande</small></span><span role="cell" class="d">3–7 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="56"><span role="cell" class="c">G·04</span><span role="cell" class="nom"><a href="#g-g04">Hitster Latino</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="57"><span role="cell" class="c">G·05</span><span role="cell" class="nom"><a href="#g-g05"><span class="fav" aria-label="Favorito">★ </span>Dixit</a><small>Mesa grande · 5 expansiones de cartas</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="58"><span role="cell" class="c">G·06</span><span role="cell" class="nom"><a href="#g-g06">Wavelength</a><small>Mesa grande</small></span><span role="cell" class="d">2–12 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="59"><span role="cell" class="c">G·07</span><span role="cell" class="nom"><a href="#g-g07">Toma 6</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="60"><span role="cell" class="c">G·08</span><span role="cell" class="nom"><a href="#g-g08">Hombres Lobo de Castronegro</a><small>Mesa grande</small></span><span role="cell" class="d">8–18 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="61"><span role="cell" class="c">G·09</span><span role="cell" class="nom"><a href="#g-g09">Saboteur</a><small>Mesa grande</small></span><span role="cell" class="d">3–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="62"><span role="cell" class="c">G·10</span><span role="cell" class="nom"><a href="#g-g10">Sospechosos Inusuales</a><small>Mesa grande</small></span><span role="cell" class="d">3–16 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="63"><span role="cell" class="c">G·11</span><span role="cell" class="nom"><a href="#g-g11">Unánimo Party</a><small>Mesa grande</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="64"><span role="cell" class="c">G·12</span><span role="cell" class="nom"><a href="#g-g12"><span class="fav" aria-label="Favorito">★ </span>Say My Name</a><small>Mesa grande · + 2 expansiones</small></span><span role="cell" class="d">4+ en equipos</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="65"><span role="cell" class="c">G·13</span><span role="cell" class="nom"><a href="#g-g13">Tutti Frutti</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="66"><span role="cell" class="c">G·14</span><span role="cell" class="nom"><a href="#g-g14">Alfamanía</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="67"><span role="cell" class="c">G·15</span><span role="cell" class="nom"><a href="#g-g15">Quickstop</a><small>Mesa grande</small></span><span role="cell" class="d">2–7 jugadores</span><span role="cell" class="d">15–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="68"><span role="cell" class="c">G·16</span><span role="cell" class="nom"><a href="#g-g16">El Melómano</a><small>Mesa grande</small></span><span role="cell" class="d">2–4 jugadores o equipos</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="69"><span role="cell" class="c">G·17</span><span role="cell" class="nom"><a href="#g-g17">Dígalo con Memes</a><small>Mesa grande</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="70"><span role="cell" class="c">G·18</span><span role="cell" class="nom"><a href="#g-g18">Decisiones de Mierda</a><small>Mesa grande</small></span><span role="cell" class="d">5–30 jugadores</span><span role="cell" class="d">20–40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="71"><span role="cell" class="c">G·19</span><span role="cell" class="nom"><a href="#g-g19">Con Eso No Se Jode</a><small>Mesa grande · Edición Ataúd · 3 mazos</small></span><span role="cell" class="d">3–10 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="72"><span role="cell" class="c">G·20</span><span role="cell" class="nom"><a href="#g-g20">El Camarero</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="73"><span role="cell" class="c">L·01</span><span role="cell" class="nom"><a href="#g-l01">Magical Athlete</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="74"><span role="cell" class="c">L·02</span><span role="cell" class="nom"><a href="#g-l02">Hot Streak</a><small>Rápidos</small></span><span role="cell" class="d">2–9 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="75"><span role="cell" class="c">L·03</span><span role="cell" class="nom"><a href="#g-l03">Flip 7</a><small>Rápidos</small></span><span role="cell" class="d">3–18 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="76"><span role="cell" class="c">L·04</span><span role="cell" class="nom"><a href="#g-l04">Love Letter</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="77"><span role="cell" class="c">L·05</span><span role="cell" class="nom"><a href="#g-l05">Trio</a><small>Rápidos</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="78"><span role="cell" class="c">L·06</span><span role="cell" class="nom"><a href="#g-l06">Ghost Blitz</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="79"><span role="cell" class="c">L·07</span><span role="cell" class="nom"><a href="#g-l07">Virus!</a><small>Rápidos · 2 expansiones</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="80"><span role="cell" class="c">L·08</span><span role="cell" class="nom"><a href="#g-l08">Kluster</a><small>Rápidos</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="81"><span role="cell" class="c">L·09</span><span role="cell" class="nom"><a href="#g-l09">Kakerlaken Poker</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="82"><span role="cell" class="c">L·10</span><span role="cell" class="nom"><a href="#g-l10">La Dama y el Tigre</a><small>Rápidos</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="83"><span role="cell" class="c">L·11</span><span role="cell" class="nom"><a href="#g-l11">Polilla Tramposa</a><small>Rápidos</small></span><span role="cell" class="d">3–5 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="84"><span role="cell" class="c">L·12</span><span role="cell" class="nom"><a href="#g-l12">Taco Gato Cabra Queso Pizza</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="85"><span role="cell" class="c">L·13</span><span role="cell" class="nom"><a href="#g-l13">Taco Atrás Cabra Queso Pizza</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="86"><span role="cell" class="c">L·14</span><span role="cell" class="nom"><a href="#g-l14">La Gran Siete</a><small>Rápidos</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">15–20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="87"><span role="cell" class="c">L·15</span><span role="cell" class="nom"><a href="#g-l15">Cobra Shanghai</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="88"><span role="cell" class="c">L·16</span><span role="cell" class="nom"><a href="#g-l16">Caranchos</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="89"><span role="cell" class="c">S·01</span><span role="cell" class="nom"><a href="#g-s01">En Palabras: Desconectados</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="90"><span role="cell" class="c">S·02</span><span role="cell" class="nom"><a href="#g-s02">En Palabras: Desconocidos</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="91"><span role="cell" class="c">S·03</span><span role="cell" class="nom"><a href="#g-s03">En Palabras: Parejas</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="92"><span role="cell" class="c">K·01</span><span role="cell" class="nom"><a href="#g-k01">Dominó</a><small>Clásicos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="93"><span role="cell" class="c">K·02</span><span role="cell" class="nom"><a href="#g-k02">UNO</a><small>Clásicos</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="94"><span role="cell" class="c">K·03</span><span role="cell" class="nom"><a href="#g-k03">4 en Línea</a><small>Clásicos</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="95"><span role="cell" class="c">K·04</span><span role="cell" class="nom"><a href="#g-k04">Batalla Naval</a><small>Clásicos</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="96"><span role="cell" class="c">K·05</span><span role="cell" class="nom"><a href="#g-k05">Monopoly</a><small>Clásicos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">90′+</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="97"><span role="cell" class="c">K·06</span><span role="cell" class="nom"><a href="#g-k06">Generala</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="98"><span role="cell" class="c">K·07</span><span role="cell" class="nom"><a href="#g-k07">Naipes Españoles</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">a convenir</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="99"><span role="cell" class="c">K·08</span><span role="cell" class="nom"><a href="#g-k08">Carrera de Mente</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila" role="row" data-i="100"><span role="cell" class="c">K·09</span><span role="cell" class="nom"><a href="#g-k09">El Erudito</a><small>Clásicos</small></span><span role="cell" class="d">2–4 jugadores o equipos</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="101"><span role="cell" class="c">K·10</span><span role="cell" class="nom"><a href="#g-k10">El Ilustrado</a><small>Clásicos</small></span><span role="cell" class="d">2–9 jugadores</span><span role="cell" class="d">40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila" role="row" data-i="102"><span role="cell" class="c">K·11</span><span role="cell" class="nom"><a href="#g-k11">Remando en Dulce de Leche</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div></div><div id="vacio" class="sinres" hidden=""><div class="sr-t">Ninguna función coincide con ese pedido.</div><div class="sr-s">Coco sugiere aflojar un filtro · <button class="reset" id="resetf2" type="button">limpiar todo</button></div></div></div>
+<div class="programa" id="programa"><div id="tabla-programa" role="table" aria-label="Programa de funciones"><div class="fila head" role="row"><span role="columnheader" class=""><button class="th" type="button" data-sort="code">Código<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="nom">Función<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="jug">Jugadores<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class=""><button class="th" type="button" data-sort="tb">Tiempo<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class="col-int"><button class="th" type="button" data-sort="int">Complejidad<i class="ar" aria-hidden="true"></i></button></span><span role="columnheader" class="col-modo"><button class="th" type="button" data-sort="modo">Modo<i class="ar" aria-hidden="true"></i></button></span></div><div class="fila" role="row" data-i="0"><span role="cell" class="c">T·01</span><span role="cell" class="nom"><a href="#g-t01">Nemesis</a><small>Terror · Expansión: Aftermath</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: muy exigente</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="1"><span role="cell" class="c">T·02</span><span role="cell" class="nom"><a href="#g-t02">Nemesis: Lockdown</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: muy exigente</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="2"><span role="cell" class="c">T·03</span><span role="cell" class="nom"><a href="#g-t03">Nemesis: Retaliation</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: muy exigente</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="3"><span role="cell" class="c">T·04</span><span role="cell" class="nom"><a href="#g-t04">Cthulhu: Death May Die</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="4"><span role="cell" class="c">T·05</span><span role="cell" class="nom"><a href="#g-t05">Cthulhu: Death May Die — Miedo a lo Desconocido</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="5"><span role="cell" class="c">T·06</span><span role="cell" class="nom"><a href="#g-t06"><span class="fav" aria-label="Favorito">★ </span>Final Girl</a><small>Terror · 15 películas en el archivo</small></span><span role="cell" class="d">1 jugador; compartido entre 2</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Solitario</span></div><div class="fila" role="row" data-i="6"><span role="cell" class="c">T·07</span><span role="cell" class="nom"><a href="#g-t07">Arkham Horror: El Juego de Cartas</a><small>Terror</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">60–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: muy exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="7"><span role="cell" class="c">T·08</span><span role="cell" class="nom"><a href="#g-t08">Las Mansiones de la Locura</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">120–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="8"><span role="cell" class="c">T·09</span><span role="cell" class="nom"><a href="#g-t09">Terrorscape</a><small>Terror</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="9"><span role="cell" class="c">T·10</span><span role="cell" class="nom"><a href="#g-t10">This War of Mine</a><small>Terror</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">45–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="10"><span role="cell" class="c">T·11</span><span role="cell" class="nom"><a href="#g-t11">Zombicide 2ª ed.</a><small>Terror</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="11"><span role="cell" class="c">T·12</span><span role="cell" class="nom"><a href="#g-t12">Dead of Winter: The Long Night</a><small>Terror</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="12"><span role="cell" class="c">T·13</span><span role="cell" class="nom"><a href="#g-t13">Betrayal at House on the Hill</a><small>Terror</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="13"><span role="cell" class="c">T·14</span><span role="cell" class="nom"><a href="#g-t14">Drácula vs Van Helsing</a><small>Terror</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="14"><span role="cell" class="c">T·15</span><span role="cell" class="nom"><a href="#g-t15">The Night Cage</a><small>Terror</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">40–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="15"><span role="cell" class="c">T·16</span><span role="cell" class="nom"><a href="#g-t16">Mysterium</a><small>Terror</small></span><span role="cell" class="d">2–7 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="16"><span role="cell" class="c">T·17</span><span role="cell" class="nom"><a href="#g-t17">Sherlock Holmes: Oficina de Investigación</a><small>Terror</small></span><span role="cell" class="d">1–8 jugadores</span><span role="cell" class="d">90–240′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="17"><span role="cell" class="c">T·18</span><span role="cell" class="nom"><a href="#g-t18">Misterio</a><small>Terror</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="18"><span role="cell" class="c">C·01</span><span role="cell" class="nom"><a href="#g-c01">El Señor de los Anillos: El Destino de la Comunidad</a><small>Cooperativos</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">60–150′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="19"><span role="cell" class="c">C·02</span><span role="cell" class="nom"><a href="#g-c02">Sleeping Gods</a><small>Cooperativos · 2 expansiones</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">60–120′ por sesión</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="20"><span role="cell" class="c">C·03</span><span role="cell" class="nom"><a href="#g-c03">La Tripulación: Mar Profundo</a><small>Cooperativos</small></span><span role="cell" class="d">3–5 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="21"><span role="cell" class="c">C·04</span><span role="cell" class="nom"><a href="#g-c04">Caza Bombas</a><small>Cooperativos</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="22"><span role="cell" class="c">C·05</span><span role="cell" class="nom"><a href="#g-c05"><span class="fav" aria-label="Favorito">★ </span>Paleo</a><small>Cooperativos · 4 expansiones</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="23"><span role="cell" class="c">C·06</span><span role="cell" class="nom"><a href="#g-c06"><span class="fav" aria-label="Favorito">★ </span>Sherlock Holmes: Detective Asesor</a><small>Cooperativos · 4 cajas de casos</small></span><span role="cell" class="d">1–8 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="24"><span role="cell" class="c">C·07</span><span role="cell" class="nom"><a href="#g-c07"><span class="fav" aria-label="Favorito">★ </span>Pandemic</a><small>Cooperativos · 3 expansiones</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="25"><span role="cell" class="c">C·08</span><span role="cell" class="nom"><a href="#g-c08">Oltréé</a><small>Cooperativos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="26"><span role="cell" class="c">C·09</span><span role="cell" class="nom"><a href="#g-c09">The Mind</a><small>Cooperativos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="27"><span role="cell" class="c">E·01</span><span role="cell" class="nom"><a href="#g-e01">7 Wonders Duel</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="28"><span role="cell" class="c">E·02</span><span role="cell" class="nom"><a href="#g-e02">Twilight Struggle</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">150–180′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◆</span><span class="visualmente-oculto">5 de 5: muy exigente</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="29"><span role="cell" class="c">E·03</span><span role="cell" class="nom"><a href="#g-e03">Blood Rage</a><small>Estrategia · 2 expansiones · hasta 5 jugadores</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="30"><span role="cell" class="c">E·04</span><span role="cell" class="nom"><a href="#g-e04">Ankh: Dioses de Egipto</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">90–120′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◆◇</span><span class="visualmente-oculto">4 de 5: exigente</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="31"><span role="cell" class="c">E·05</span><span role="cell" class="nom"><a href="#g-e05">Heat</a><small>Estrategia</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="32"><span role="cell" class="c">E·06</span><span role="cell" class="nom"><a href="#g-e06">Wingspan</a><small>Estrategia · + aves de América</small></span><span role="cell" class="d">1–5 jugadores</span><span role="cell" class="d">60–75′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="33"><span role="cell" class="c">E·07</span><span role="cell" class="nom"><a href="#g-e07">Rebirth</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="34"><span role="cell" class="c">E·08</span><span role="cell" class="nom"><a href="#g-e08">Azul</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="35"><span role="cell" class="c">E·09</span><span role="cell" class="nom"><a href="#g-e09">Clank!</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="36"><span role="cell" class="c">E·10</span><span role="cell" class="nom"><a href="#g-e10">7 Wonders</a><small>Estrategia</small></span><span role="cell" class="d">3–7 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="37"><span role="cell" class="c">E·11</span><span role="cell" class="nom"><a href="#g-e11">Toy Battle</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="38"><span role="cell" class="c">E·12</span><span role="cell" class="nom"><a href="#g-e12">Akropolis</a><small>Estrategia · + Athena</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">25–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="39"><span role="cell" class="c">E·13</span><span role="cell" class="nom"><a href="#g-e13">Tag Team</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="40"><span role="cell" class="c">E·14</span><span role="cell" class="nom"><a href="#g-e14"><span class="fav" aria-label="Favorito">★ </span>Aventureros al Tren: Europa</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="41"><span role="cell" class="c">E·15</span><span role="cell" class="nom"><a href="#g-e15">Memoir '44</a><small>Estrategia · Edición Refresh 2025</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="42"><span role="cell" class="c">E·16</span><span role="cell" class="nom"><a href="#g-e16">Carcassonne</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">35′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="43"><span role="cell" class="c">E·17</span><span role="cell" class="nom"><a href="#g-e17">Cyclades</a><small>Estrategia · + Titans</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">60–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="44"><span role="cell" class="c">E·18</span><span role="cell" class="nom"><a href="#g-e18">King of Tokyo Duel</a><small>Estrategia</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">15–20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="45"><span role="cell" class="c">E·19</span><span role="cell" class="nom"><a href="#g-e19">Dewan</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="46"><span role="cell" class="c">E·20</span><span role="cell" class="nom"><a href="#g-e20">Hive Pocket</a><small>Estrategia · Ultimate · 3 expansiones</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="47"><span role="cell" class="c">E·21</span><span role="cell" class="nom"><a href="#g-e21">Survive the Island</a><small>Estrategia · + Monster Pack</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">45–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="48"><span role="cell" class="c">E·22</span><span role="cell" class="nom"><a href="#g-e22">Coffee Rush</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="49"><span role="cell" class="c">E·23</span><span role="cell" class="nom"><a href="#g-e23">Catan</a><small>Estrategia · + ampliación 5/6 jugadores</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">75–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="50"><span role="cell" class="c">E·24</span><span role="cell" class="nom"><a href="#g-e24">Quorum</a><small>Estrategia</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="51"><span role="cell" class="c">E·25</span><span role="cell" class="nom"><a href="#g-e25">Quoridor Pac-Man</a><small>Estrategia</small></span><span role="cell" class="d">2–5 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="52"><span role="cell" class="c">E·26</span><span role="cell" class="nom"><a href="#g-e26">TEG</a><small>Estrategia</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">120′+</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="53"><span role="cell" class="c">G·01</span><span role="cell" class="nom"><a href="#g-g01">Feed the Kraken</a><small>Mesa grande</small></span><span role="cell" class="d">5–11 jugadores</span><span role="cell" class="d">45–90′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◆◇◇</span><span class="visualmente-oculto">3 de 5: medio</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="54"><span role="cell" class="c">G·02</span><span role="cell" class="nom"><a href="#g-g02">Código Secreto</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="55"><span role="cell" class="c">G·03</span><span role="cell" class="nom"><a href="#g-g03">Just One</a><small>Mesa grande</small></span><span role="cell" class="d">3–7 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="56"><span role="cell" class="c">G·04</span><span role="cell" class="nom"><a href="#g-g04">Hitster Latino</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="57"><span role="cell" class="c">G·05</span><span role="cell" class="nom"><a href="#g-g05"><span class="fav" aria-label="Favorito">★ </span>Dixit</a><small>Mesa grande · 5 expansiones de cartas</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="58"><span role="cell" class="c">G·06</span><span role="cell" class="nom"><a href="#g-g06">Wavelength</a><small>Mesa grande</small></span><span role="cell" class="d">2–12 jugadores</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="59"><span role="cell" class="c">G·07</span><span role="cell" class="nom"><a href="#g-g07">Toma 6</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="60"><span role="cell" class="c">G·08</span><span role="cell" class="nom"><a href="#g-g08">Hombres Lobo de Castronegro</a><small>Mesa grande</small></span><span role="cell" class="d">8–18 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila alt" role="row" data-i="61"><span role="cell" class="c">G·09</span><span role="cell" class="nom"><a href="#g-g09">Saboteur</a><small>Mesa grande</small></span><span role="cell" class="d">3–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◆◇◇◇</span><span class="visualmente-oculto">2 de 5: liviano</span></span><span role="cell" class="m col-modo">Roles ocultos</span></div><div class="fila" role="row" data-i="62"><span role="cell" class="c">G·10</span><span role="cell" class="nom"><a href="#g-g10">Sospechosos Inusuales</a><small>Mesa grande</small></span><span role="cell" class="d">3–16 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="63"><span role="cell" class="c">G·11</span><span role="cell" class="nom"><a href="#g-g11">Unánimo Party</a><small>Mesa grande</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="64"><span role="cell" class="c">G·12</span><span role="cell" class="nom"><a href="#g-g12"><span class="fav" aria-label="Favorito">★ </span>Say My Name</a><small>Mesa grande · + 2 expansiones</small></span><span role="cell" class="d">4+ en equipos</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="65"><span role="cell" class="c">G·13</span><span role="cell" class="nom"><a href="#g-g13">Tutti Frutti</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="66"><span role="cell" class="c">G·14</span><span role="cell" class="nom"><a href="#g-g14">Alfamanía</a><small>Mesa grande</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="67"><span role="cell" class="c">G·15</span><span role="cell" class="nom"><a href="#g-g15">Quickstop</a><small>Mesa grande</small></span><span role="cell" class="d">2–7 jugadores</span><span role="cell" class="d">15–30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="68"><span role="cell" class="c">G·16</span><span role="cell" class="nom"><a href="#g-g16">El Melómano</a><small>Mesa grande</small></span><span role="cell" class="d">2–4 jugadores o equipos</span><span role="cell" class="d">30–45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="69"><span role="cell" class="c">G·17</span><span role="cell" class="nom"><a href="#g-g17">Dígalo con Memes</a><small>Mesa grande</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="70"><span role="cell" class="c">G·18</span><span role="cell" class="nom"><a href="#g-g18">Decisiones de Mierda</a><small>Mesa grande</small></span><span role="cell" class="d">5–30 jugadores</span><span role="cell" class="d">20–40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="71"><span role="cell" class="c">G·19</span><span role="cell" class="nom"><a href="#g-g19">Con Eso No Se Jode</a><small>Mesa grande · Edición Ataúd · 3 mazos</small></span><span role="cell" class="d">3–10 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="72"><span role="cell" class="c">G·20</span><span role="cell" class="nom"><a href="#g-g20">El Camarero</a><small>Mesa grande</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="73"><span role="cell" class="c">L·01</span><span role="cell" class="nom"><a href="#g-l01">Magical Athlete</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="74"><span role="cell" class="c">L·02</span><span role="cell" class="nom"><a href="#g-l02">Hot Streak</a><small>Rápidos</small></span><span role="cell" class="d">2–9 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="75"><span role="cell" class="c">L·03</span><span role="cell" class="nom"><a href="#g-l03">Flip 7</a><small>Rápidos</small></span><span role="cell" class="d">3–18 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="76"><span role="cell" class="c">L·04</span><span role="cell" class="nom"><a href="#g-l04">Love Letter</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="77"><span role="cell" class="c">L·05</span><span role="cell" class="nom"><a href="#g-l05">Trio</a><small>Rápidos</small></span><span role="cell" class="d">3–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="78"><span role="cell" class="c">L·06</span><span role="cell" class="nom"><a href="#g-l06">Ghost Blitz</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="79"><span role="cell" class="c">L·07</span><span role="cell" class="nom"><a href="#g-l07">Virus!</a><small>Rápidos · 2 expansiones</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="80"><span role="cell" class="c">L·08</span><span role="cell" class="nom"><a href="#g-l08">Kluster</a><small>Rápidos</small></span><span role="cell" class="d">1–4 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="81"><span role="cell" class="c">L·09</span><span role="cell" class="nom"><a href="#g-l09">Kakerlaken Poker</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="82"><span role="cell" class="c">L·10</span><span role="cell" class="nom"><a href="#g-l10">La Dama y el Tigre</a><small>Rápidos</small></span><span role="cell" class="d">1–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="83"><span role="cell" class="c">L·11</span><span role="cell" class="nom"><a href="#g-l11">Polilla Tramposa</a><small>Rápidos</small></span><span role="cell" class="d">3–5 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="84"><span role="cell" class="c">L·12</span><span role="cell" class="nom"><a href="#g-l12">Taco Gato Cabra Queso Pizza</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="85"><span role="cell" class="c">L·13</span><span role="cell" class="nom"><a href="#g-l13">Taco Atrás Cabra Queso Pizza</a><small>Rápidos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="86"><span role="cell" class="c">L·14</span><span role="cell" class="nom"><a href="#g-l14">La Gran Siete</a><small>Rápidos</small></span><span role="cell" class="d">3–8 jugadores</span><span role="cell" class="d">15–20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="87"><span role="cell" class="c">L·15</span><span role="cell" class="nom"><a href="#g-l15">Cobra Shanghai</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">15′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="88"><span role="cell" class="c">L·16</span><span role="cell" class="nom"><a href="#g-l16">Caranchos</a><small>Rápidos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="89"><span role="cell" class="c">S·01</span><span role="cell" class="nom"><a href="#g-s01">En Palabras: Desconectados</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="90"><span role="cell" class="c">S·02</span><span role="cell" class="nom"><a href="#g-s02">En Palabras: Desconocidos</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila alt" role="row" data-i="91"><span role="cell" class="c">S·03</span><span role="cell" class="nom"><a href="#g-s03">En Palabras: Parejas</a><small>Sobremesa</small></span><span role="cell" class="d">2 o más</span><span role="cell" class="d">el que quieran</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Cooperativo</span></div><div class="fila" role="row" data-i="92"><span role="cell" class="c">K·01</span><span role="cell" class="nom"><a href="#g-k01">Dominó</a><small>Clásicos</small></span><span role="cell" class="d">2–4 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="93"><span role="cell" class="c">K·02</span><span role="cell" class="nom"><a href="#g-k02">UNO</a><small>Clásicos</small></span><span role="cell" class="d">2–10 jugadores</span><span role="cell" class="d">30′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="94"><span role="cell" class="c">K·03</span><span role="cell" class="nom"><a href="#g-k03">4 en Línea</a><small>Clásicos</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">10′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="95"><span role="cell" class="c">K·04</span><span role="cell" class="nom"><a href="#g-k04">Batalla Naval</a><small>Clásicos</small></span><span role="cell" class="d">2 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="96"><span role="cell" class="c">K·05</span><span role="cell" class="nom"><a href="#g-k05">Monopoly</a><small>Clásicos</small></span><span role="cell" class="d">2–8 jugadores</span><span role="cell" class="d">90′+</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="97"><span role="cell" class="c">K·06</span><span role="cell" class="nom"><a href="#g-k06">Generala</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">20′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila" role="row" data-i="98"><span role="cell" class="c">K·07</span><span role="cell" class="nom"><a href="#g-k07">Naipes Españoles</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">a convenir</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div><div class="fila alt" role="row" data-i="99"><span role="cell" class="c">K·08</span><span role="cell" class="nom"><a href="#g-k08">Carrera de Mente</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">45′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila" role="row" data-i="100"><span role="cell" class="c">K·09</span><span role="cell" class="nom"><a href="#g-k09">El Erudito</a><small>Clásicos</small></span><span role="cell" class="d">2–4 jugadores o equipos</span><span role="cell" class="d">60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila alt" role="row" data-i="101"><span role="cell" class="c">K·10</span><span role="cell" class="nom"><a href="#g-k10">El Ilustrado</a><small>Clásicos</small></span><span role="cell" class="d">2–9 jugadores</span><span role="cell" class="d">40′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">En equipos</span></div><div class="fila" role="row" data-i="102"><span role="cell" class="c">K·11</span><span role="cell" class="nom"><a href="#g-k11">Remando en Dulce de Leche</a><small>Clásicos</small></span><span role="cell" class="d">2–6 jugadores</span><span role="cell" class="d">30–60′</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">◆◇◇◇◇</span><span class="visualmente-oculto">1 de 5: muy liviano</span></span><span role="cell" class="m col-modo">Competitivo</span></div></div><div id="vacio" class="sinres" hidden=""><div class="sr-t">Ninguna función coincide con ese pedido.</div><div class="sr-s">Coco sugiere aflojar un filtro · <button class="reset" id="resetf2" type="button">limpiar todo</button></div></div></div>
 
 </div>
 </div>
@@ -6186,7 +6187,7 @@ seguro("telon",function(){
 
 const $=s=>document.querySelector(s);
 const rombos=i=>"◆".repeat(i)+"◇".repeat(5-i);
-const intTxt=["","muy liviano","liviano","medio","exigente","intenso"];
+const intTxt=["","muy liviano","liviano","medio","exigente","muy exigente"];
 const jugTxt=g=>g.jl||((g.jug[0]===g.jug[1])?`${g.jug[0]}`:`${g.jug[0]}–${g.jug[1]}`);
 const jugFichaTxt=g=>/jugador|jugadores|equipos|o más/.test(jugTxt(g))?jugTxt(g):`${jugTxt(g)} jugadores`;
 const gid=c=>"g-"+c.toLowerCase().replace("·","");
@@ -7580,7 +7581,7 @@ ${log?`<div class="logline">${log}</div>`:""}
 <div class="fichastats">
 <span><span class="k">Jugadores</span>${jugFichaTxt(g)}</span>
 <span><span class="k">Duración</span>${g.min}</span>
-<span><span class="k">Intensidad</span><span class="rombos">${rombos(g.int)}</span> ${intTxt[g.int]}</span>
+<span><span class="k">Complejidad</span><span class="rombos">${rombos(g.int)}</span> ${intTxt[g.int]}</span>
 <span><span class="k">Modo</span>${g.modo}</span>
 </div>
 ${g.exp?`<span class="expchip">${g.exp}</span>`:""}
@@ -7619,7 +7620,7 @@ document.addEventListener("click",e=>{
 /* ============ CARTELERA ============ */
 const NOMSALA={t:"Terror",c:"Cooperativos",e:"Estrategia",g:"Mesa grande",l:"Rápidos",s:"Sobremesa",k:"Clásicos"};
 const programa=$("#programa");
-const COLUMNAS=[["code","Código",""],["nom","Función",""],["jug","Jugadores",""],["tb","Tiempo",""],["int","Intensidad","col-int"],["modo","Modo","col-modo"]];
+const COLUMNAS=[["code","Código",""],["nom","Función",""],["jug","Jugadores",""],["tb","Tiempo",""],["int","Complejidad","col-int"],["modo","Modo","col-modo"]];
 if(programa)programa.innerHTML=`<div id="tabla-programa" role="table" aria-label="Programa de funciones"><div class="fila head" role="row">${COLUMNAS.map(([key,label,cl])=>`<span role="columnheader" class="${cl}"><button class="th" type="button" data-sort="${key}">${label}<i class="ar" aria-hidden="true"></i></button></span>`).join("")}</div>${JUEGOS.map((g,i)=>`<div class="fila" role="row" data-i="${i}"><span role="cell" class="c">${g.c}</span><span role="cell" class="nom"><a href="#${gid(g.c)}">${g.fav?'<span class="fav" aria-label="Favorito">★ </span>':""}${esc(g.n)}</a><small>${NOMSALA[g.sala]}${g.exp?" · "+esc(g.exp):""}</small></span><span role="cell" class="d">${jugFichaTxt(g)}</span><span role="cell" class="d">${esc(g.min)}</span><span role="cell" class="d col-int rombos"><span aria-hidden="true">${rombos(g.int)}</span><span class="visualmente-oculto">${g.int} de 5: ${intTxt[g.int]}</span></span><span role="cell" class="m col-modo">${esc(modoTxt(g))}</span></div>`).join("")}</div><div id="vacio" class="sinres" hidden><div class="sr-t">Ninguna función coincide con ese pedido.</div><div class="sr-s">Coco sugiere aflojar un filtro · <button class="reset" id="resetf2" type="button">limpiar todo</button></div></div>`;
 if(programa)programa.addEventListener("click",e=>{const row=e.target.closest(".fila[data-i]");if(row&&!e.target.closest("a,button")&&!String(window.getSelection()))row.querySelector(".nom a").click();});
 const _meta=$("#metacartelera");
@@ -7651,7 +7652,9 @@ seguro("orden-columnas",function(){
 });
 
 /* ============ FILTROS ============ */
-const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false};
+const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false,c:null};
+const COMP_TXT={"1":"muy liviano","2":"algo liviano","3":"hasta complejidad media","4":"hasta exigente","4+":"para jugadores"};
+function pasaComp(g){if(!F.c)return true;if(F.c==="4+")return g.int>=4;return g.int<=Number(F.c);}
 const soloDos=g=>{const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
 const PT=[20,45,60,90,120,180].map(n=>["hasta "+n+" minutos por juego",String(n)]);
 const MODOS=["Cooperativo", "Competitivo", "En equipos", "Roles ocultos", "Solitario"];
@@ -7670,7 +7673,7 @@ function pasaTiempo(g){return !F.t||F.t==="999"||g.tiempo.libre||(g.tiempo.hasta
 function candidatos(){
  if(F.p>=13&&!$("#jugadores-exactos").checkValidity())return [];
  const q=norm(F.q||"");
- return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>coincide(s,q))));
+ return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaComp(g)&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>coincide(s,q))));
 }
 function parejasCompatibles(vis){
  const result=[];
@@ -7686,7 +7689,7 @@ function aplicar(){
  const vis=candidatos(),codes=new Set(vis.map(g=>g.c));
  document.querySelectorAll("#programa .fila[data-i]").forEach(row=>{const g=JUEGOS[+row.dataset.i];row.classList.toggle("oculta",!g||!codes.has(g.c));});
  const count=$("#cuenta"),vacio=$("#vacio");if(count)count.textContent=vis.length;if(vacio)vacio.hidden=vis.length>0;
- const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
+ const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.c)parts.push(COMP_TXT[F.c]);if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
  const ticket=$("#tk-texto");if(ticket){ticket.replaceChildren(document.createTextNode(parts.length?"ENTRADA — ":"ENTRADA GENERAL — "));const b=document.createElement("b");b.textContent=parts.length?parts.join(" · "):"SIN FILTROS";ticket.appendChild(b);}
  const rf=$("#resultado-filtros");if(rf)rf.textContent=`Mostrando ${vis.length} ${vis.length===1?"función disponible":"funciones disponibles"}${parts.length?" para "+parts.join(" · "):""}.${F.t&&F.t!=="999"?" Se toma la duración máxima indicada; los juegos de tiempo libre se pueden adaptar.":""}`;
  const single=$("#qjugar"),double=$("#qdoble");if(single)single.disabled=!vis.length;
@@ -7696,6 +7699,7 @@ function aplicar(){
  $("#f-tiempo").value=F.t||"";
  $("#f-modo").value=[...F.m][0]||"";
  const fp=$("#f-premio");if(fp)fp.checked=F.premio;
+ const fc=$("#f-comp");if(fc)fc.value=F.c||"";
  $("#ayuda-modo").textContent=AYUDA_MODOS[$("#f-modo").value]||"Todas: mostrá cualquier forma de jugar.";
  const exacto=$("#jugadores-extra");if(exacto)exacto.hidden=!(F.p>=13);
  $("#jugadores-exactos").setAttribute("aria-invalid",String(F.p>=13&&!$("#jugadores-exactos").checkValidity()));
@@ -7704,7 +7708,7 @@ function aplicar(){
  restripe();cineList(cineBefore);
 }
 function cambiarFiltros(){clearTimeout(consultaTimer);consultaTimer=null;cancelarRecomendacion();aplicar();}
-function resetTodo(){F.p=F.t=F.q=null;F.duo=false;F.premio=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
+function resetTodo(){F.p=F.t=F.q=F.c=null;F.duo=false;F.premio=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
 $("#resetf")?.addEventListener("click",resetTodo);
 document.addEventListener("click",e=>{if(e.target.closest("#resetf2"))resetTodo();});
 $("#f-jug").addEventListener("change",e=>{
@@ -7713,6 +7717,7 @@ $("#f-jug").addEventListener("change",e=>{
  F.duo=v==="2x";
  cambiarFiltros();if(v==="more")$("#jugadores-exactos").focus();
 });
+$("#f-comp")?.addEventListener("change",e=>{F.c=e.target.value||null;cambiarFiltros();});
 $("#f-premio")?.addEventListener("change",e=>{F.premio=e.target.checked;cambiarFiltros();});
 $("#f-tiempo").addEventListener("change",e=>{F.t=e.target.value||null;cambiarFiltros();});
 $("#f-modo").addEventListener("change",e=>{F.m.clear();if(e.target.value)F.m.add(e.target.value);cambiarFiltros();});
