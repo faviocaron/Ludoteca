@@ -829,7 +829,7 @@ button:disabled{opacity:.55;cursor:not-allowed}#print-contexto{padding:12px 40px
 @media print{.fila>span:nth-child(4){display:block!important}.programa{padding:12px 0}.fila{grid-template-columns:45px minmax(0,1fr) 100px 64px 70px 83px!important;gap:7px;font-size:9px}.fila.head{font-size:8px}.fila .nom small{font-size:8px}.hoja-cab{padding:12px 0}#print-contexto{padding-left:0}.fila .nom a{color:#000}}
 
 /* Boletería: selección simple, instrucciones próximas a cada control. */
-.boleteria .filtros{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:26px}
+.boleteria .filtros{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:26px}
 .boleteria .fgrupo{min-width:0}.boleteria .flabel{display:block;font-size:.875rem;letter-spacing:.025em;text-transform:none;line-height:1.5;margin-bottom:9px}.boleteria .opcional{color:var(--humo);font-family:var(--grotesk);font-size:.8rem;margin-left:8px}
 .fselect{width:100%;min-height:50px;padding:12px 30px 12px 14px;border:1px solid var(--linea-oro);border-radius:0;background:#0F0A06;color:var(--marfil);font-family:var(--grotesk);font-size:1rem;line-height:1.5;color-scheme:dark;cursor:pointer}.fselect option{background:#0F0A06;color:var(--marfil)}.fselect:focus-visible{outline:2px solid var(--orovivo);outline-offset:3px}.fayuda{margin:9px 0 0;color:var(--humo);font-family:var(--grotesk);font-size:.875rem;line-height:1.55;letter-spacing:normal;text-transform:none}
 .boleteria .fgrupo-accion{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--linea-oro-suave);padding-top:24px}.boleteria .fgrupo-accion button{width:100%;white-space:normal;min-height:54px;letter-spacing:.07em;font-size:.875rem}.boleteria #jugadores-extra{margin-top:16px}.boleteria #jugadores-extra label{font-size:.875rem;line-height:1.5;margin-bottom:8px}.boleteria #jugadores-exactos{font-size:1rem;min-height:48px}.boleteria #jugadores-exactos[aria-invalid="true"]{border-color:var(--carmesivivo)}.boleteria .ayuda.guia{font-size:1rem;max-width:760px}.boleteria .resultado-filtros{font-family:var(--grotesk);font-size:.875rem;letter-spacing:normal}.boleteria .fbuscar{margin-bottom:28px}
@@ -2861,6 +2861,7 @@ html{scroll-padding-top:env(safe-area-inset-top)}
 <div class="fgrupo"><label class="flabel" for="f-tiempo">¿Cuánto tiempo tienen por juego?</label><select id="f-tiempo" class="fselect" aria-describedby="ayuda-tiempo"><option value="">Sin límite de tiempo</option><option value="20">Hasta 20 minutos</option><option value="45">Hasta 45 minutos</option><option value="60">Hasta 60 minutos</option><option value="90">Hasta 90 minutos</option><option value="120">Hasta 120 minutos</option><option value="180">Hasta 180 minutos</option></select><p class="fayuda" id="ayuda-tiempo">Elegí el máximo disponible. Las duraciones son aproximadas.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-modo">¿Qué experiencia buscan?</label><select id="f-modo" class="fselect" aria-describedby="ayuda-modo"><option value="">Todas</option><option value="Cooperativo">Cooperativo</option><option value="Competitivo">Competitivo</option><option value="En equipos">En equipos</option><option value="Roles ocultos">Roles ocultos</option><option value="Solitario">Solitario</option></select><p class="fayuda" id="ayuda-modo" aria-live="polite">Todas: mostrá cualquier forma de jugar.</p></div>
 <div class="fgrupo"><label class="flabel" for="f-comp">¿Cuánta complejidad de reglas?</label><select id="f-comp" class="fselect" aria-describedby="ayuda-comp"><option value="">Cualquier complejidad</option><option value="1">Muy liviano · ◆</option><option value="2">Liviano · ◆◆</option><option value="3">Medio · ◆◆◆</option><option value="4">Exigente · ◆◆◆◆</option><option value="5">Muy exigente · ◆◆◆◆◆</option></select><p class="fayuda" id="ayuda-comp" aria-live="polite">Cuánto cuesta aprender y explicar las reglas, no la tensión de la partida.</p></div>
+<div class="fgrupo"><label class="flabel" for="f-sala">¿En qué sala?</label><select id="f-sala" class="fselect" aria-describedby="ayuda-sala"><option value="">Todas las salas</option><option value="t">Terror &amp; Suspenso</option><option value="c">Aventura Cooperativa</option><option value="e">Estrategia &amp; Conquista</option><option value="g">La Mesa Grande</option><option value="l">Rápidos &amp; Livianos</option><option value="s">La Sobremesa</option><option value="k">Los Clásicos</option></select><p class="fayuda" id="ayuda-sala">Para quedarse en un género: terror, cooperativos, estrategia y demás.</p></div>
 <div class="fgrupo fgrupo-accion"><div><button class="qjugar" id="qjugar" title="Elegir un juego entre los resultados" type="button" aria-describedby="ayuda-uno">🎟️ Que Coco elija un juego</button><p class="fayuda" id="ayuda-uno">Una recomendación entre los juegos de la lista.</p></div><div><button class="qdoble" id="qdoble" title="Elegir dos juegos para la misma mesa" type="button" aria-describedby="ayuda-doble">🎬 Programa doble · 2 juegos</button><p class="fayuda" id="ayuda-doble">Dos juegos para jugar uno después del otro. El tiempo elegido se aplica a cada uno.</p></div></div>
 </div>
 <div class="ticket">
@@ -7652,7 +7653,8 @@ seguro("orden-columnas",function(){
 });
 
 /* ============ FILTROS ============ */
-const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false,c:null};
+const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false,c:null,s:null};
+const SALA_TXT=Object.fromEntries(SALAS.map(x=>[x.id,x.nombre]));
 const COMP_TXT={"1":"complejidad muy liviana","2":"complejidad liviana","3":"complejidad media","4":"complejidad exigente","5":"complejidad muy exigente"};
 function pasaComp(g){return !F.c||g.int===Number(F.c);}
 const soloDos=g=>{const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
@@ -7673,7 +7675,7 @@ function pasaTiempo(g){return !F.t||F.t==="999"||g.tiempo.libre||(g.tiempo.hasta
 function candidatos(){
  if(F.p>=13&&!$("#jugadores-exactos").checkValidity())return [];
  const q=norm(F.q||"");
- return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaComp(g)&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>coincide(s,q))));
+ return JUEGOS.filter(g=>(!F.p||admiteJugadores(g,F.p))&&(!F.duo||soloDos(g))&&(!F.premio||!!PREMIOS[g.c])&&pasaComp(g)&&(!F.s||g.sala===F.s)&&pasaTiempo(g)&&(!F.m.size||modosDe(g).some(m=>F.m.has(m)))&&(!q||[g.n,g.c,GENEROS[g.c]||""].some(s=>coincide(s,q))));
 }
 function parejasCompatibles(vis){
  const result=[];
@@ -7689,7 +7691,7 @@ function aplicar(){
  const vis=candidatos(),codes=new Set(vis.map(g=>g.c));
  document.querySelectorAll("#programa .fila[data-i]").forEach(row=>{const g=JUEGOS[+row.dataset.i];row.classList.toggle("oculta",!g||!codes.has(g.c));});
  const count=$("#cuenta"),vacio=$("#vacio");if(count)count.textContent=vis.length;if(vacio)vacio.hidden=vis.length>0;
- const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.c)parts.push(COMP_TXT[F.c]);if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
+ const parts=[];if(F.p)parts.push(F.duo?"2 personas, solo juegos para dos":`${F.p} ${F.p===1?"persona":"personas"}`);if(F.t)parts.push(PT.find(t=>t[1]===F.t)?.[0]||"");if(F.m.size)parts.push([...F.m].join(" o "));if(F.s)parts.push(`sala ${SALA_TXT[F.s]||""}`);if(F.c)parts.push(COMP_TXT[F.c]);if(F.premio)parts.push("solo premiados");if(F.q)parts.push(`búsqueda: «${F.q}»`);
  const ticket=$("#tk-texto");if(ticket){ticket.replaceChildren(document.createTextNode(parts.length?"ENTRADA — ":"ENTRADA GENERAL — "));const b=document.createElement("b");b.textContent=parts.length?parts.join(" · "):"SIN FILTROS";ticket.appendChild(b);}
  const rf=$("#resultado-filtros");if(rf)rf.textContent=`Mostrando ${vis.length} ${vis.length===1?"función disponible":"funciones disponibles"}${parts.length?" para "+parts.join(" · "):""}.${F.t&&F.t!=="999"?" Se toma la duración máxima indicada; los juegos de tiempo libre se pueden adaptar.":""}`;
  const single=$("#qjugar"),double=$("#qdoble");if(single)single.disabled=!vis.length;
@@ -7700,6 +7702,7 @@ function aplicar(){
  $("#f-modo").value=[...F.m][0]||"";
  const fp=$("#f-premio");if(fp)fp.checked=F.premio;
  const fc=$("#f-comp");if(fc)fc.value=F.c||"";
+ const fs=$("#f-sala");if(fs)fs.value=F.s||"";
  $("#ayuda-modo").textContent=AYUDA_MODOS[$("#f-modo").value]||"Todas: mostrá cualquier forma de jugar.";
  const exacto=$("#jugadores-extra");if(exacto)exacto.hidden=!(F.p>=13);
  $("#jugadores-exactos").setAttribute("aria-invalid",String(F.p>=13&&!$("#jugadores-exactos").checkValidity()));
@@ -7708,7 +7711,7 @@ function aplicar(){
  restripe();cineList(cineBefore);
 }
 function cambiarFiltros(){clearTimeout(consultaTimer);consultaTimer=null;cancelarRecomendacion();aplicar();}
-function resetTodo(){F.p=F.t=F.q=F.c=null;F.duo=false;F.premio=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
+function resetTodo(){F.p=F.t=F.q=F.c=F.s=null;F.duo=false;F.premio=false;F.m.clear();const q=$("#q"),extra=$("#jugadores-exactos");if(q)q.value="";if(extra)extra.value="13";cambiarFiltros();}
 $("#resetf")?.addEventListener("click",resetTodo);
 document.addEventListener("click",e=>{if(e.target.closest("#resetf2"))resetTodo();});
 $("#f-jug").addEventListener("change",e=>{
@@ -7717,6 +7720,7 @@ $("#f-jug").addEventListener("change",e=>{
  F.duo=v==="2x";
  cambiarFiltros();if(v==="more")$("#jugadores-exactos").focus();
 });
+$("#f-sala")?.addEventListener("change",e=>{F.s=e.target.value||null;cambiarFiltros();});
 $("#f-comp")?.addEventListener("change",e=>{F.c=e.target.value||null;cambiarFiltros();});
 $("#f-premio")?.addEventListener("change",e=>{F.premio=e.target.checked;cambiarFiltros();});
 $("#f-tiempo").addEventListener("change",e=>{F.t=e.target.value||null;cambiarFiltros();});
