@@ -800,12 +800,13 @@ html.rev-on .rev.in{opacity:1;transform:none}
   #cartelera .salahead,#cartelera .regla,#cartelera .sobret{display:none!important}
   html.rev-on .rev{opacity:1!important;transform:none!important}
   /* La hoja, igual que en el celular */
-  .hoja{box-shadow:none!important;transform:none!important;margin:0 auto!important;max-width:150mm;background:var(--papel)!important}
-  .hoja::after{display:none}
+  .hoja{box-shadow:none!important;transform:none!important;margin:0 auto!important;max-width:150mm;background:var(--papel)!important;background-image:none!important}
+  .hoja::after,.hoja::before{display:none!important;content:none!important;background:none!important}
+  #cartelera>.wrap{padding:0!important;max-width:none!important}
   .hoja-cab{padding:10px 0 14px;gap:10px}
   .hoja-cab .hc-tit{font-size:2.6rem;padding:10px 8px 8px}
-  #print-contexto{padding:0!important}
-  .programa{padding:6px 0 10px}
+  .programa{padding:6px 18px 10px}
+  #print-contexto{padding:0 18px!important}
   .fila{grid-template-columns:1fr!important;gap:0;padding:9px 4px;font-size:.84rem;break-inside:avoid;page-break-inside:avoid}
   .fila.head{display:none!important}
   .fila>span.c,.fila>span.d,.fila>span.m{display:none!important}
