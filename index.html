@@ -3966,7 +3966,8 @@ const JUEGOS=[
       "hasta": 60,
       "libre": false
     },
-    "cajas": 1
+    "cajas": 1,
+    "duo": 1
   },
   {
     "c": "E·17",
@@ -7966,7 +7967,7 @@ const F={p:null,t:null,m:new Set(),q:null,duo:false,premio:false,c:null,s:null};
 const SALA_TXT=Object.fromEntries(SALAS.map(x=>[x.id,x.nombre]));
 const COMP_TXT={"1":"complejidad muy liviana","2":"complejidad liviana","3":"complejidad media","4":"complejidad exigente","5":"complejidad muy exigente"};
 function pasaComp(g){return !F.c||g.int===Number(F.c);}
-const soloDos=g=>{const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
+const soloDos=g=>{if(g.duo)return true;const r=rangoJugadores(g);return r[0]===2&&r[1]===2;};
 const PT=[20,45,60,90,120,180].map(n=>["hasta "+n+" minutos por juego",String(n)]);
 const MODOS=["Cooperativo", "Competitivo", "En equipos", "Roles ocultos", "Solitario"];
 const fmodo=$("#f-modo");
